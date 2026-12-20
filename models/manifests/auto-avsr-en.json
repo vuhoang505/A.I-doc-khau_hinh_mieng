@@ -1,0 +1,21 @@
+{
+  "id": "auto-avsr-en",
+  "name": "Auto-AVSR · LRS3 INT8",
+  "adapter": "auto_avsr_ctc_v1",
+  "language": "en",
+  "license": "LRS3 · Chỉ nghiên cứu phi thương mại",
+  "source": "https://huggingface.co/eschmechel/auto-avsr-lrs3-vsr-int8-onnx",
+  "tokens": 5049,
+  "files": [
+    {
+      "name": "lipread_ctc.int8.onnx",
+      "size": 203357712,
+      "sha256": "da02d72ee472eb3d7d50f7dd309bfe81973acb4cac8bb770dd86aa97872f195b"
+    },
+    {
+      "name": "tokens.json",
+      "size": 78452,
+      "sha256": "97f0f20cfebadaf51f7cdb9e7a26835fa0fbd6a956701434e899a4f9934d979c"
+    }
+  ]
+}

@@ -1,0 +1,3003 @@
+{
+  "date": "2026-12-19",
+  "method": "../docs/SHORT_PHRASES.md",
+  "fixtures": "short_samples.json",
+  "distinct_inputs": 126,
+  "backend": "cpu",
+  "quality": "balanced",
+  "decoder": "ctc",
+  "physical_camera": false,
+  "models": {
+    "vi": "vietlip-so17",
+    "en": "auto-avsr-en"
+  },
+  "runs": {
+    "en-25": {
+      "language": "en",
+      "fps_assumption": 25,
+      "repeated_endpoints": false,
+      "five_words": false,
+      "native_rate": false,
+      "group": "both",
+      "report": {
+        "check_greetings": {
+          "n": 11,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 8,
+            "no_segment": 7,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 11,
+            "word_edits": 11,
+            "reference_chars": 55,
+            "char_edits": 48,
+            "wer": 1.0,
+            "cer": 0.872727
+          },
+          "short": {
+            "exact": 3,
+            "with_choices": 3,
+            "empty": 5,
+            "no_segment": 1,
+            "read_greeting": 3,
+            "includes_greeting": 3,
+            "reference_words": 11,
+            "word_edits": 9,
+            "reference_chars": 55,
+            "char_edits": 37,
+            "wer": 0.818182,
+            "cer": 0.672727
+          }
+        },
+        "check_controls": {
+          "n": 22,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 19,
+            "no_segment": 18,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 22,
+            "word_edits": 21,
+            "reference_chars": 88,
+            "char_edits": 87,
+            "wer": 0.954545,
+            "cer": 0.988636
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 13,
+            "no_segment": 8,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 22,
+            "word_edits": 21,
+            "reference_chars": 88,
+            "char_edits": 75,
+            "wer": 0.954545,
+            "cer": 0.852273
+          }
+        },
+        "dev_greetings": {
+          "n": 4,
+          "standard": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 2,
+            "no_segment": 2,
+            "read_greeting": 2,
+            "includes_greeting": 2,
+            "reference_words": 4,
+            "word_edits": 2,
+            "reference_chars": 20,
+            "char_edits": 10,
+            "wer": 0.5,
+            "cer": 0.5
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 2,
+            "no_segment": 1,
+            "read_greeting": 2,
+            "includes_greeting": 2,
+            "reference_words": 4,
+            "word_edits": 2,
+            "reference_chars": 20,
+            "char_edits": 10,
+            "wer": 0.5,
+            "cer": 0.5
+          }
+        },
+        "dev_controls": {
+          "n": 8,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 7,
+            "no_segment": 7,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 8,
+            "word_edits": 8,
+            "reference_chars": 32,
+            "char_edits": 31,
+            "wer": 1.0,
+            "cer": 0.96875
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 3,
+            "no_segment": 2,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 8,
+            "word_edits": 9,
+            "reference_chars": 32,
+            "char_edits": 35,
+            "wer": 1.125,
+            "cer": 1.09375
+          }
+        },
+        "repeat_greetings": {
+          "n": 15,
+          "standard": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 10,
+            "no_segment": 9,
+            "read_greeting": 2,
+            "includes_greeting": 2,
+            "reference_words": 15,
+            "word_edits": 14,
+            "reference_chars": 75,
+            "char_edits": 64,
+            "wer": 0.933333,
+            "cer": 0.853333
+          },
+          "short": {
+            "exact": 5,
+            "with_choices": 6,
+            "empty": 6,
+            "no_segment": 2,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 15,
+            "word_edits": 11,
+            "reference_chars": 75,
+            "char_edits": 50,
+            "wer": 0.733333,
+            "cer": 0.666667
+          }
+        },
+        "repeat_controls": {
+          "n": 30,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 25,
+            "no_segment": 24,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 30,
+            "word_edits": 31,
+            "reference_chars": 120,
+            "char_edits": 120,
+            "wer": 1.033333,
+            "cer": 1.0
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 2,
+            "empty": 15,
+            "no_segment": 11,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 30,
+            "word_edits": 30,
+            "reference_chars": 120,
+            "char_edits": 107,
+            "wer": 1.0,
+            "cer": 0.891667
+          }
+        },
+        "all_greetings": {
+          "n": 30,
+          "standard": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 20,
+            "no_segment": 18,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 30,
+            "word_edits": 27,
+            "reference_chars": 150,
+            "char_edits": 122,
+            "wer": 0.9,
+            "cer": 0.813333
+          },
+          "short": {
+            "exact": 10,
+            "with_choices": 11,
+            "empty": 13,
+            "no_segment": 4,
+            "read_greeting": 10,
+            "includes_greeting": 10,
+            "reference_words": 30,
+            "word_edits": 22,
+            "reference_chars": 150,
+            "char_edits": 97,
+            "wer": 0.733333,
+            "cer": 0.646667
+          }
+        },
+        "all_controls": {
+          "n": 60,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 51,
+            "no_segment": 49,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 60,
+            "word_edits": 60,
+            "reference_chars": 240,
+            "char_edits": 238,
+            "wer": 1.0,
+            "cer": 0.991667
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 4,
+            "empty": 31,
+            "no_segment": 21,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 60,
+            "word_edits": 60,
+            "reference_chars": 240,
+            "char_edits": 217,
+            "wer": 1.0,
+            "cer": 0.904167
+          }
+        }
+      },
+      "timing_ms": {
+        "standard": {
+          "median_when_inferred": 104.9,
+          "n": 23
+        },
+        "short": {
+          "median_when_inferred": 418.5,
+          "n": 65
+        }
+      },
+      "by_group": {
+        "greetings": {
+          "ids": [
+            "F01-09-02",
+            "F01-09",
+            "F02-09-02",
+            "F02-09",
+            "F04-09-02",
+            "F04-09",
+            "F05-09-02",
+            "F05-09",
+            "F06-09-02",
+            "F06-09",
+            "F07-09-02",
+            "F07-09",
+            "F08-09-02",
+            "F08-09",
+            "F09-09-02",
+            "F09-09",
+            "F10-09-02",
+            "F10-09",
+            "F11-09-02",
+            "F11-09",
+            "M01-09-02",
+            "M01-09",
+            "M02-09-02",
+            "M02-09",
+            "M04-09-02",
+            "M04-09",
+            "M07-09-02",
+            "M07-09",
+            "M08-09-02",
+            "M08-09"
+          ],
+          "standard": {
+            "exact": [
+              "F04-09-02",
+              "F04-09",
+              "F06-09-02",
+              "M01-09",
+              "M02-09"
+            ],
+            "empty": [
+              "F01-09-02",
+              "F01-09",
+              "F02-09-02",
+              "F02-09",
+              "F05-09-02",
+              "F05-09",
+              "F08-09-02",
+              "F08-09",
+              "F09-09-02",
+              "F09-09",
+              "F10-09-02",
+              "F10-09",
+              "F11-09-02",
+              "F11-09",
+              "M04-09-02",
+              "M04-09",
+              "M07-09-02",
+              "M07-09",
+              "M08-09-02",
+              "M08-09"
+            ],
+            "choice_only": []
+          },
+          "short": {
+            "exact": [
+              "F04-09-02",
+              "F04-09",
+              "F05-09",
+              "F06-09-02",
+              "F11-09-02",
+              "F11-09",
+              "M01-09",
+              "M02-09",
+              "M04-09-02",
+              "M08-09-02"
+            ],
+            "empty": [
+              "F01-09-02",
+              "F01-09",
+              "F02-09",
+              "F05-09-02",
+              "F07-09-02",
+              "F08-09",
+              "F09-09-02",
+              "F09-09",
+              "F10-09-02",
+              "F10-09",
+              "M04-09",
+              "M07-09-02",
+              "M08-09"
+            ],
+            "choice_only": [
+              "F08-09-02"
+            ]
+          },
+          "wrong_to_correct": [],
+          "empty_to_correct": [
+            "F05-09",
+            "F11-09-02",
+            "F11-09",
+            "M04-09-02",
+            "M08-09-02"
+          ],
+          "correct_to_missed": []
+        },
+        "controls": {
+          "ids": [
+            "F01-08-02",
+            "F01-08",
+            "F01-10-02",
+            "F01-10",
+            "F02-08-02",
+            "F02-08",
+            "F02-10-02",
+            "F02-10",
+            "F04-08-02",
+            "F04-08",
+            "F04-10-02",
+            "F04-10",
+            "F05-08-02",
+            "F05-08",
+            "F05-10-02",
+            "F05-10",
+            "F06-08-02",
+            "F06-08",
+            "F06-10-02",
+            "F06-10",
+            "F07-08-02",
+            "F07-08",
+            "F07-10-02",
+            "F07-10",
+            "F08-08-02",
+            "F08-08",
+            "F08-10-02",
+            "F08-10",
+            "F09-08-02",
+            "F09-08",
+            "F09-10-02",
+            "F09-10",
+            "F10-08-02",
+            "F10-08",
+            "F10-10-02",
+            "F10-10",
+            "F11-08-02",
+            "F11-08",
+            "F11-10-02",
+            "F11-10",
+            "M01-08-02",
+            "M01-08",
+            "M01-10-02",
+            "M01-10",
+            "M02-08-02",
+            "M02-08",
+            "M02-10-02",
+            "M02-10",
+            "M04-08-02",
+            "M04-08",
+            "M04-10-02",
+            "M04-10",
+            "M07-08-02",
+            "M07-08",
+            "M07-10-02",
+            "M07-10",
+            "M08-08-02",
+            "M08-08",
+            "M08-10-02",
+            "M08-10"
+          ],
+          "standard": {
+            "exact": [
+              "F05-08"
+            ],
+            "empty": [
+              "F01-08-02",
+              "F01-08",
+              "F01-10-02",
+              "F01-10",
+              "F02-08-02",
+              "F02-08",
+              "F02-10-02",
+              "F04-08-02",
+              "F04-08",
+              "F04-10",
+              "F05-08-02",
+              "F05-10-02",
+              "F05-10",
+              "F06-10",
+              "F07-08-02",
+              "F07-08",
+              "F07-10-02",
+              "F07-10",
+              "F08-08-02",
+              "F08-08",
+              "F08-10-02",
+              "F08-10",
+              "F09-08-02",
+              "F09-08",
+              "F09-10-02",
+              "F09-10",
+              "F10-08-02",
+              "F10-08",
+              "F10-10-02",
+              "F10-10",
+              "F11-08-02",
+              "F11-08",
+              "F11-10-02",
+              "F11-10",
+              "M01-08-02",
+              "M01-08",
+              "M01-10-02",
+              "M02-08",
+              "M02-10-02",
+              "M02-10",
+              "M04-08-02",
+              "M04-08",
+              "M04-10",
+              "M07-08-02",
+              "M07-08",
+              "M07-10-02",
+              "M07-10",
+              "M08-08-02",
+              "M08-08",
+              "M08-10-02",
+              "M08-10"
+            ],
+            "choice_only": [],
+            "includes_greeting": []
+          },
+          "short": {
+            "exact": [
+              "F05-08",
+              "M04-08"
+            ],
+            "empty": [
+              "F01-08-02",
+              "F01-10-02",
+              "F01-10",
+              "F02-08-02",
+              "F02-08",
+              "F04-08-02",
+              "F04-08",
+              "F05-10-02",
+              "F05-10",
+              "F07-08-02",
+              "F07-08",
+              "F08-08",
+              "F08-10",
+              "F09-08-02",
+              "F09-08",
+              "F09-10",
+              "F10-08-02",
+              "F10-08",
+              "F10-10-02",
+              "F10-10",
+              "F11-08-02",
+              "F11-10-02",
+              "F11-10",
+              "M01-10-02",
+              "M02-10-02",
+              "M04-10",
+              "M07-08",
+              "M08-08-02",
+              "M08-08",
+              "M08-10-02",
+              "M08-10"
+            ],
+            "choice_only": [
+              "F05-08-02",
+              "M04-08-02"
+            ],
+            "includes_greeting": []
+          },
+          "wrong_to_correct": [],
+          "empty_to_correct": [
+            "M04-08"
+          ],
+          "correct_to_missed": []
+        }
+      }
+    },
+    "en-rest": {
+      "language": "en",
+      "fps_assumption": 15,
+      "repeated_endpoints": true,
+      "five_words": false,
+      "native_rate": false,
+      "group": "both",
+      "report": {
+        "check_greetings": {
+          "n": 11,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 3,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 11,
+            "word_edits": 12,
+            "reference_chars": 55,
+            "char_edits": 53,
+            "wer": 1.090909,
+            "cer": 0.963636
+          },
+          "short": {
+            "exact": 6,
+            "with_choices": 6,
+            "empty": 2,
+            "no_segment": 0,
+            "read_greeting": 6,
+            "includes_greeting": 6,
+            "reference_words": 11,
+            "word_edits": 6,
+            "reference_chars": 55,
+            "char_edits": 22,
+            "wer": 0.545455,
+            "cer": 0.4
+          }
+        },
+        "check_controls": {
+          "n": 22,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 8,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 22,
+            "word_edits": 23,
+            "reference_chars": 88,
+            "char_edits": 80,
+            "wer": 1.045455,
+            "cer": 0.909091
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 8,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 22,
+            "word_edits": 21,
+            "reference_chars": 88,
+            "char_edits": 72,
+            "wer": 0.954545,
+            "cer": 0.818182
+          }
+        },
+        "dev_greetings": {
+          "n": 4,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 3,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 4,
+            "word_edits": 3,
+            "reference_chars": 20,
+            "char_edits": 15,
+            "wer": 0.75,
+            "cer": 0.75
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 2,
+            "no_segment": 0,
+            "read_greeting": 2,
+            "includes_greeting": 2,
+            "reference_words": 4,
+            "word_edits": 2,
+            "reference_chars": 20,
+            "char_edits": 10,
+            "wer": 0.5,
+            "cer": 0.5
+          }
+        },
+        "dev_controls": {
+          "n": 8,
+          "standard": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 1,
+            "no_segment": 1,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 8,
+            "word_edits": 7,
+            "reference_chars": 32,
+            "char_edits": 29,
+            "wer": 0.875,
+            "cer": 0.90625
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 2,
+            "empty": 1,
+            "no_segment": 1,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 8,
+            "word_edits": 9,
+            "reference_chars": 32,
+            "char_edits": 35,
+            "wer": 1.125,
+            "cer": 1.09375
+          }
+        },
+        "repeat_greetings": {
+          "n": 15,
+          "standard": {
+            "exact": 3,
+            "with_choices": 3,
+            "empty": 3,
+            "no_segment": 0,
+            "read_greeting": 3,
+            "includes_greeting": 3,
+            "reference_words": 15,
+            "word_edits": 15,
+            "reference_chars": 75,
+            "char_edits": 54,
+            "wer": 1.0,
+            "cer": 0.72
+          },
+          "short": {
+            "exact": 5,
+            "with_choices": 6,
+            "empty": 6,
+            "no_segment": 0,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 15,
+            "word_edits": 11,
+            "reference_chars": 75,
+            "char_edits": 48,
+            "wer": 0.733333,
+            "cer": 0.64
+          }
+        },
+        "repeat_controls": {
+          "n": 30,
+          "standard": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 7,
+            "no_segment": 1,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 30,
+            "word_edits": 32,
+            "reference_chars": 120,
+            "char_edits": 112,
+            "wer": 1.066667,
+            "cer": 0.933333
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 3,
+            "empty": 11,
+            "no_segment": 1,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 30,
+            "word_edits": 31,
+            "reference_chars": 120,
+            "char_edits": 97,
+            "wer": 1.033333,
+            "cer": 0.808333
+          }
+        },
+        "all_greetings": {
+          "n": 30,
+          "standard": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 9,
+            "no_segment": 0,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 30,
+            "word_edits": 30,
+            "reference_chars": 150,
+            "char_edits": 122,
+            "wer": 1.0,
+            "cer": 0.813333
+          },
+          "short": {
+            "exact": 13,
+            "with_choices": 14,
+            "empty": 10,
+            "no_segment": 0,
+            "read_greeting": 13,
+            "includes_greeting": 13,
+            "reference_words": 30,
+            "word_edits": 19,
+            "reference_chars": 150,
+            "char_edits": 80,
+            "wer": 0.633333,
+            "cer": 0.533333
+          }
+        },
+        "all_controls": {
+          "n": 60,
+          "standard": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 16,
+            "no_segment": 2,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 60,
+            "word_edits": 62,
+            "reference_chars": 240,
+            "char_edits": 221,
+            "wer": 1.033333,
+            "cer": 0.920833
+          },
+          "short": {
+            "exact": 3,
+            "with_choices": 6,
+            "empty": 20,
+            "no_segment": 2,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 60,
+            "word_edits": 61,
+            "reference_chars": 240,
+            "char_edits": 204,
+            "wer": 1.016667,
+            "cer": 0.85
+          }
+        }
+      },
+      "timing_ms": {
+        "standard": {
+          "median_when_inferred": 270.6,
+          "n": 88
+        },
+        "short": {
+          "median_when_inferred": 580.95,
+          "n": 88
+        }
+      },
+      "by_group": {
+        "greetings": {
+          "ids": [
+            "F01-09-02",
+            "F01-09",
+            "F02-09-02",
+            "F02-09",
+            "F04-09-02",
+            "F04-09",
+            "F05-09-02",
+            "F05-09",
+            "F06-09-02",
+            "F06-09",
+            "F07-09-02",
+            "F07-09",
+            "F08-09-02",
+            "F08-09",
+            "F09-09-02",
+            "F09-09",
+            "F10-09-02",
+            "F10-09",
+            "F11-09-02",
+            "F11-09",
+            "M01-09-02",
+            "M01-09",
+            "M02-09-02",
+            "M02-09",
+            "M04-09-02",
+            "M04-09",
+            "M07-09-02",
+            "M07-09",
+            "M08-09-02",
+            "M08-09"
+          ],
+          "standard": {
+            "exact": [
+              "F04-09-02",
+              "F04-09",
+              "F05-09",
+              "F07-09-02",
+              "M08-09-02"
+            ],
+            "empty": [
+              "F01-09-02",
+              "F01-09",
+              "F05-09-02",
+              "F06-09",
+              "F09-09-02",
+              "F09-09",
+              "M01-09",
+              "M04-09",
+              "M08-09"
+            ],
+            "choice_only": []
+          },
+          "short": {
+            "exact": [
+              "F04-09-02",
+              "F04-09",
+              "F05-09",
+              "F07-09-02",
+              "F07-09",
+              "F08-09-02",
+              "F08-09",
+              "F11-09",
+              "M01-09",
+              "M02-09",
+              "M04-09-02",
+              "M08-09-02",
+              "M08-09"
+            ],
+            "empty": [
+              "F01-09-02",
+              "F01-09",
+              "F05-09-02",
+              "F06-09-02",
+              "F09-09-02",
+              "F09-09",
+              "F10-09",
+              "F11-09-02",
+              "M04-09",
+              "M07-09-02"
+            ],
+            "choice_only": [
+              "M02-09-02"
+            ]
+          },
+          "wrong_to_correct": [
+            "F07-09",
+            "F08-09-02",
+            "F08-09",
+            "F11-09",
+            "M02-09",
+            "M04-09-02"
+          ],
+          "empty_to_correct": [
+            "M01-09",
+            "M08-09"
+          ],
+          "correct_to_missed": []
+        },
+        "controls": {
+          "ids": [
+            "F01-08-02",
+            "F01-08",
+            "F01-10-02",
+            "F01-10",
+            "F02-08-02",
+            "F02-08",
+            "F02-10-02",
+            "F02-10",
+            "F04-08-02",
+            "F04-08",
+            "F04-10-02",
+            "F04-10",
+            "F05-08-02",
+            "F05-08",
+            "F05-10-02",
+            "F05-10",
+            "F06-08-02",
+            "F06-08",
+            "F06-10-02",
+            "F06-10",
+            "F07-08-02",
+            "F07-08",
+            "F07-10-02",
+            "F07-10",
+            "F08-08-02",
+            "F08-08",
+            "F08-10-02",
+            "F08-10",
+            "F09-08-02",
+            "F09-08",
+            "F09-10-02",
+            "F09-10",
+            "F10-08-02",
+            "F10-08",
+            "F10-10-02",
+            "F10-10",
+            "F11-08-02",
+            "F11-08",
+            "F11-10-02",
+            "F11-10",
+            "M01-08-02",
+            "M01-08",
+            "M01-10-02",
+            "M01-10",
+            "M02-08-02",
+            "M02-08",
+            "M02-10-02",
+            "M02-10",
+            "M04-08-02",
+            "M04-08",
+            "M04-10-02",
+            "M04-10",
+            "M07-08-02",
+            "M07-08",
+            "M07-10-02",
+            "M07-10",
+            "M08-08-02",
+            "M08-08",
+            "M08-10-02",
+            "M08-10"
+          ],
+          "standard": {
+            "exact": [
+              "F05-08-02",
+              "F05-08",
+              "M01-08",
+              "M04-08-02",
+              "M04-08"
+            ],
+            "empty": [
+              "F02-08",
+              "F04-08-02",
+              "F04-08",
+              "F06-08",
+              "F07-08-02",
+              "F07-08",
+              "F09-08",
+              "F09-10",
+              "F10-08-02",
+              "F10-10-02",
+              "F10-10",
+              "F11-08-02",
+              "M02-08-02",
+              "M02-08",
+              "M04-10-02",
+              "M08-08"
+            ],
+            "choice_only": [],
+            "includes_greeting": []
+          },
+          "short": {
+            "exact": [
+              "F05-08-02",
+              "F05-08",
+              "M04-08"
+            ],
+            "empty": [
+              "F01-08-02",
+              "F01-10-02",
+              "F02-10",
+              "F04-08-02",
+              "F04-08",
+              "F05-10",
+              "F07-08-02",
+              "F07-08",
+              "F09-08-02",
+              "F09-08",
+              "F09-10",
+              "F10-08-02",
+              "F10-10-02",
+              "F10-10",
+              "F11-10-02",
+              "M04-10-02",
+              "M07-08",
+              "M08-08-02",
+              "M08-08",
+              "M08-10-02"
+            ],
+            "choice_only": [
+              "F11-08-02",
+              "M01-08",
+              "M04-08-02"
+            ],
+            "includes_greeting": []
+          },
+          "wrong_to_correct": [],
+          "empty_to_correct": [],
+          "correct_to_missed": [
+            "M01-08",
+            "M04-08-02"
+          ]
+        }
+      }
+    },
+    "en": {
+      "language": "en",
+      "fps_assumption": 15,
+      "repeated_endpoints": false,
+      "five_words": false,
+      "native_rate": false,
+      "group": "both",
+      "report": {
+        "check_greetings": {
+          "n": 11,
+          "standard": {
+            "exact": 3,
+            "with_choices": 3,
+            "empty": 4,
+            "no_segment": 1,
+            "read_greeting": 3,
+            "includes_greeting": 3,
+            "reference_words": 11,
+            "word_edits": 8,
+            "reference_chars": 55,
+            "char_edits": 38,
+            "wer": 0.727273,
+            "cer": 0.690909
+          },
+          "short": {
+            "exact": 6,
+            "with_choices": 6,
+            "empty": 2,
+            "no_segment": 0,
+            "read_greeting": 6,
+            "includes_greeting": 6,
+            "reference_words": 11,
+            "word_edits": 6,
+            "reference_chars": 55,
+            "char_edits": 22,
+            "wer": 0.545455,
+            "cer": 0.4
+          }
+        },
+        "check_controls": {
+          "n": 22,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 15,
+            "no_segment": 8,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 22,
+            "word_edits": 21,
+            "reference_chars": 88,
+            "char_edits": 76,
+            "wer": 0.954545,
+            "cer": 0.863636
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 7,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 22,
+            "word_edits": 21,
+            "reference_chars": 88,
+            "char_edits": 72,
+            "wer": 0.954545,
+            "cer": 0.818182
+          }
+        },
+        "dev_greetings": {
+          "n": 4,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 2,
+            "no_segment": 1,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 4,
+            "word_edits": 4,
+            "reference_chars": 20,
+            "char_edits": 20,
+            "wer": 1.0,
+            "cer": 1.0
+          },
+          "short": {
+            "exact": 3,
+            "with_choices": 3,
+            "empty": 1,
+            "no_segment": 0,
+            "read_greeting": 3,
+            "includes_greeting": 3,
+            "reference_words": 4,
+            "word_edits": 1,
+            "reference_chars": 20,
+            "char_edits": 5,
+            "wer": 0.25,
+            "cer": 0.25
+          }
+        },
+        "dev_controls": {
+          "n": 8,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 2,
+            "no_segment": 2,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 8,
+            "word_edits": 9,
+            "reference_chars": 32,
+            "char_edits": 36,
+            "wer": 1.125,
+            "cer": 1.125
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 2,
+            "empty": 1,
+            "no_segment": 1,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 8,
+            "word_edits": 9,
+            "reference_chars": 32,
+            "char_edits": 35,
+            "wer": 1.125,
+            "cer": 1.09375
+          }
+        },
+        "repeat_greetings": {
+          "n": 15,
+          "standard": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 7,
+            "no_segment": 2,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 15,
+            "word_edits": 12,
+            "reference_chars": 75,
+            "char_edits": 47,
+            "wer": 0.8,
+            "cer": 0.626667
+          },
+          "short": {
+            "exact": 5,
+            "with_choices": 6,
+            "empty": 6,
+            "no_segment": 0,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 15,
+            "word_edits": 11,
+            "reference_chars": 75,
+            "char_edits": 48,
+            "wer": 0.733333,
+            "cer": 0.64
+          }
+        },
+        "repeat_controls": {
+          "n": 30,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 13,
+            "no_segment": 11,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 30,
+            "word_edits": 30,
+            "reference_chars": 120,
+            "char_edits": 108,
+            "wer": 1.0,
+            "cer": 0.9
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 4,
+            "empty": 8,
+            "no_segment": 1,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 30,
+            "word_edits": 32,
+            "reference_chars": 120,
+            "char_edits": 103,
+            "wer": 1.066667,
+            "cer": 0.858333
+          }
+        },
+        "all_greetings": {
+          "n": 30,
+          "standard": {
+            "exact": 8,
+            "with_choices": 8,
+            "empty": 13,
+            "no_segment": 4,
+            "read_greeting": 8,
+            "includes_greeting": 8,
+            "reference_words": 30,
+            "word_edits": 24,
+            "reference_chars": 150,
+            "char_edits": 105,
+            "wer": 0.8,
+            "cer": 0.7
+          },
+          "short": {
+            "exact": 14,
+            "with_choices": 15,
+            "empty": 9,
+            "no_segment": 0,
+            "read_greeting": 14,
+            "includes_greeting": 14,
+            "reference_words": 30,
+            "word_edits": 18,
+            "reference_chars": 150,
+            "char_edits": 75,
+            "wer": 0.6,
+            "cer": 0.5
+          }
+        },
+        "all_controls": {
+          "n": 60,
+          "standard": {
+            "exact": 3,
+            "with_choices": 3,
+            "empty": 30,
+            "no_segment": 21,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 60,
+            "word_edits": 60,
+            "reference_chars": 240,
+            "char_edits": 220,
+            "wer": 1.0,
+            "cer": 0.916667
+          },
+          "short": {
+            "exact": 3,
+            "with_choices": 7,
+            "empty": 16,
+            "no_segment": 2,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 60,
+            "word_edits": 62,
+            "reference_chars": 240,
+            "char_edits": 210,
+            "wer": 1.033333,
+            "cer": 0.875
+          }
+        }
+      },
+      "timing_ms": {
+        "standard": {
+          "median_when_inferred": 138.2,
+          "n": 65
+        },
+        "short": {
+          "median_when_inferred": 565.4,
+          "n": 88
+        }
+      },
+      "by_group": {
+        "greetings": {
+          "ids": [
+            "F01-09-02",
+            "F01-09",
+            "F02-09-02",
+            "F02-09",
+            "F04-09-02",
+            "F04-09",
+            "F05-09-02",
+            "F05-09",
+            "F06-09-02",
+            "F06-09",
+            "F07-09-02",
+            "F07-09",
+            "F08-09-02",
+            "F08-09",
+            "F09-09-02",
+            "F09-09",
+            "F10-09-02",
+            "F10-09",
+            "F11-09-02",
+            "F11-09",
+            "M01-09-02",
+            "M01-09",
+            "M02-09-02",
+            "M02-09",
+            "M04-09-02",
+            "M04-09",
+            "M07-09-02",
+            "M07-09",
+            "M08-09-02",
+            "M08-09"
+          ],
+          "standard": {
+            "exact": [
+              "F04-09-02",
+              "F05-09",
+              "F07-09-02",
+              "F08-09-02",
+              "F11-09",
+              "M02-09",
+              "M04-09-02",
+              "M08-09-02"
+            ],
+            "empty": [
+              "F01-09-02",
+              "F01-09",
+              "F05-09-02",
+              "F08-09",
+              "F09-09-02",
+              "F09-09",
+              "F10-09-02",
+              "F10-09",
+              "F11-09-02",
+              "M02-09-02",
+              "M04-09",
+              "M07-09-02",
+              "M08-09"
+            ],
+            "choice_only": []
+          },
+          "short": {
+            "exact": [
+              "F04-09-02",
+              "F04-09",
+              "F05-09",
+              "F07-09-02",
+              "F07-09",
+              "F08-09-02",
+              "F08-09",
+              "F11-09",
+              "M01-09",
+              "M02-09",
+              "M04-09-02",
+              "M04-09",
+              "M08-09-02",
+              "M08-09"
+            ],
+            "empty": [
+              "F01-09-02",
+              "F01-09",
+              "F05-09-02",
+              "F06-09-02",
+              "F09-09-02",
+              "F09-09",
+              "F10-09",
+              "F11-09-02",
+              "M07-09-02"
+            ],
+            "choice_only": [
+              "M02-09-02"
+            ]
+          },
+          "wrong_to_correct": [
+            "F04-09",
+            "F07-09",
+            "M01-09"
+          ],
+          "empty_to_correct": [
+            "F08-09",
+            "M04-09",
+            "M08-09"
+          ],
+          "correct_to_missed": []
+        },
+        "controls": {
+          "ids": [
+            "F01-08-02",
+            "F01-08",
+            "F01-10-02",
+            "F01-10",
+            "F02-08-02",
+            "F02-08",
+            "F02-10-02",
+            "F02-10",
+            "F04-08-02",
+            "F04-08",
+            "F04-10-02",
+            "F04-10",
+            "F05-08-02",
+            "F05-08",
+            "F05-10-02",
+            "F05-10",
+            "F06-08-02",
+            "F06-08",
+            "F06-10-02",
+            "F06-10",
+            "F07-08-02",
+            "F07-08",
+            "F07-10-02",
+            "F07-10",
+            "F08-08-02",
+            "F08-08",
+            "F08-10-02",
+            "F08-10",
+            "F09-08-02",
+            "F09-08",
+            "F09-10-02",
+            "F09-10",
+            "F10-08-02",
+            "F10-08",
+            "F10-10-02",
+            "F10-10",
+            "F11-08-02",
+            "F11-08",
+            "F11-10-02",
+            "F11-10",
+            "M01-08-02",
+            "M01-08",
+            "M01-10-02",
+            "M01-10",
+            "M02-08-02",
+            "M02-08",
+            "M02-10-02",
+            "M02-10",
+            "M04-08-02",
+            "M04-08",
+            "M04-10-02",
+            "M04-10",
+            "M07-08-02",
+            "M07-08",
+            "M07-10-02",
+            "M07-10",
+            "M08-08-02",
+            "M08-08",
+            "M08-10-02",
+            "M08-10"
+          ],
+          "standard": {
+            "exact": [
+              "F05-08-02",
+              "F05-08",
+              "M04-08"
+            ],
+            "empty": [
+              "F01-08-02",
+              "F01-10-02",
+              "F01-10",
+              "F02-08",
+              "F04-08-02",
+              "F04-08",
+              "F05-10",
+              "F06-08",
+              "F07-08-02",
+              "F07-08",
+              "F08-08",
+              "F08-10",
+              "F09-08",
+              "F09-10",
+              "F10-08-02",
+              "F10-08",
+              "F10-10-02",
+              "F10-10",
+              "F11-08-02",
+              "F11-10-02",
+              "F11-10",
+              "M01-10-02",
+              "M02-08-02",
+              "M02-08",
+              "M02-10-02",
+              "M07-08",
+              "M08-08-02",
+              "M08-08",
+              "M08-10-02",
+              "M08-10"
+            ],
+            "choice_only": [],
+            "includes_greeting": []
+          },
+          "short": {
+            "exact": [
+              "F05-08-02",
+              "F05-08",
+              "M04-08"
+            ],
+            "empty": [
+              "F01-10-02",
+              "F02-10",
+              "F04-08-02",
+              "F04-08",
+              "F07-08-02",
+              "F07-08",
+              "F09-08-02",
+              "F09-08",
+              "F09-10",
+              "F10-08-02",
+              "F10-10-02",
+              "F10-10",
+              "F11-10-02",
+              "M07-08",
+              "M08-08",
+              "M08-10-02"
+            ],
+            "choice_only": [
+              "F01-08-02",
+              "F11-08-02",
+              "M01-08",
+              "M04-08-02"
+            ],
+            "includes_greeting": []
+          },
+          "wrong_to_correct": [],
+          "empty_to_correct": [],
+          "correct_to_missed": []
+        }
+      }
+    },
+    "vi-longer": {
+      "language": "vi",
+      "fps_assumption": null,
+      "repeated_endpoints": false,
+      "five_words": true,
+      "native_rate": false,
+      "group": "both",
+      "report": {
+        "check_greetings": {
+          "n": 5,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 25,
+            "word_edits": 8,
+            "reference_chars": 93,
+            "char_edits": 25,
+            "wer": 0.32,
+            "cer": 0.268817
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 1,
+            "reference_words": 25,
+            "word_edits": 7,
+            "reference_chars": 93,
+            "char_edits": 23,
+            "wer": 0.28,
+            "cer": 0.247312
+          }
+        },
+        "dev_greetings": {
+          "n": 5,
+          "standard": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 3,
+            "reference_words": 25,
+            "word_edits": 4,
+            "reference_chars": 92,
+            "char_edits": 11,
+            "wer": 0.16,
+            "cer": 0.119565
+          },
+          "short": {
+            "exact": 4,
+            "with_choices": 4,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 4,
+            "reference_words": 25,
+            "word_edits": 2,
+            "reference_chars": 92,
+            "char_edits": 6,
+            "wer": 0.08,
+            "cer": 0.065217
+          }
+        },
+        "repeat_greetings": {
+          "n": 6,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 2,
+            "reference_words": 30,
+            "word_edits": 12,
+            "reference_chars": 110,
+            "char_edits": 37,
+            "wer": 0.4,
+            "cer": 0.336364
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 3,
+            "reference_words": 30,
+            "word_edits": 12,
+            "reference_chars": 110,
+            "char_edits": 34,
+            "wer": 0.4,
+            "cer": 0.309091
+          }
+        },
+        "repeat_controls": {
+          "n": 2,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 10,
+            "word_edits": 4,
+            "reference_chars": 32,
+            "char_edits": 15,
+            "wer": 0.4,
+            "cer": 0.46875
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 1,
+            "reference_words": 10,
+            "word_edits": 4,
+            "reference_chars": 32,
+            "char_edits": 15,
+            "wer": 0.4,
+            "cer": 0.46875
+          }
+        },
+        "all_greetings": {
+          "n": 16,
+          "standard": {
+            "exact": 3,
+            "with_choices": 3,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 5,
+            "reference_words": 80,
+            "word_edits": 24,
+            "reference_chars": 295,
+            "char_edits": 73,
+            "wer": 0.3,
+            "cer": 0.247458
+          },
+          "short": {
+            "exact": 7,
+            "with_choices": 7,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 8,
+            "reference_words": 80,
+            "word_edits": 21,
+            "reference_chars": 295,
+            "char_edits": 63,
+            "wer": 0.2625,
+            "cer": 0.213559
+          }
+        },
+        "all_controls": {
+          "n": 2,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 10,
+            "word_edits": 4,
+            "reference_chars": 32,
+            "char_edits": 15,
+            "wer": 0.4,
+            "cer": 0.46875
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 1,
+            "reference_words": 10,
+            "word_edits": 4,
+            "reference_chars": 32,
+            "char_edits": 15,
+            "wer": 0.4,
+            "cer": 0.46875
+          }
+        }
+      },
+      "timing_ms": {
+        "standard": {
+          "median_when_inferred": 455.25,
+          "n": 18
+        },
+        "short": {
+          "median_when_inferred": 790.5,
+          "n": 18
+        }
+      },
+      "by_group": {
+        "greetings": {
+          "ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V5",
+            "V8",
+            "V4",
+            "V6",
+            "V7",
+            "V9",
+            "V10",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V18"
+          ],
+          "standard": {
+            "exact": [
+              "V2",
+              "V8",
+              "V18"
+            ],
+            "empty": [],
+            "choice_only": []
+          },
+          "short": {
+            "exact": [
+              "V1",
+              "V2",
+              "V5",
+              "V8",
+              "V7",
+              "V14",
+              "V18"
+            ],
+            "empty": [],
+            "choice_only": []
+          },
+          "wrong_to_correct": [
+            "V1",
+            "V5",
+            "V7",
+            "V14"
+          ],
+          "empty_to_correct": [],
+          "correct_to_missed": []
+        },
+        "controls": {
+          "ids": [
+            "V11",
+            "V17"
+          ],
+          "standard": {
+            "exact": [],
+            "empty": [],
+            "choice_only": [],
+            "includes_greeting": []
+          },
+          "short": {
+            "exact": [],
+            "empty": [],
+            "choice_only": [],
+            "includes_greeting": [
+              "V11"
+            ]
+          },
+          "wrong_to_correct": [],
+          "empty_to_correct": [],
+          "correct_to_missed": []
+        }
+      }
+    },
+    "vi-native-rest": {
+      "language": "vi",
+      "fps_assumption": null,
+      "repeated_endpoints": true,
+      "five_words": false,
+      "native_rate": true,
+      "group": "both",
+      "report": {
+        "check_greetings": {
+          "n": 5,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 10,
+            "word_edits": 11,
+            "reference_chars": 35,
+            "char_edits": 35,
+            "wer": 1.1,
+            "cer": 1.0
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 10,
+            "word_edits": 9,
+            "reference_chars": 35,
+            "char_edits": 29,
+            "wer": 0.9,
+            "cer": 0.828571
+          }
+        },
+        "check_controls": {
+          "n": 3,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 9,
+            "word_edits": 8,
+            "reference_chars": 27,
+            "char_edits": 23,
+            "wer": 0.888889,
+            "cer": 0.851852
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 1,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 9,
+            "word_edits": 3,
+            "reference_chars": 27,
+            "char_edits": 9,
+            "wer": 0.333333,
+            "cer": 0.333333
+          }
+        },
+        "dev_greetings": {
+          "n": 9,
+          "standard": {
+            "exact": 4,
+            "with_choices": 4,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 4,
+            "includes_greeting": 4,
+            "reference_words": 18,
+            "word_edits": 9,
+            "reference_chars": 63,
+            "char_edits": 27,
+            "wer": 0.5,
+            "cer": 0.428571
+          },
+          "short": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 18,
+            "word_edits": 10,
+            "reference_chars": 63,
+            "char_edits": 32,
+            "wer": 0.555556,
+            "cer": 0.507937
+          }
+        },
+        "dev_controls": {
+          "n": 3,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 9,
+            "word_edits": 8,
+            "reference_chars": 30,
+            "char_edits": 26,
+            "wer": 0.888889,
+            "cer": 0.866667
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 1,
+            "reference_words": 9,
+            "word_edits": 10,
+            "reference_chars": 30,
+            "char_edits": 32,
+            "wer": 1.111111,
+            "cer": 1.066667
+          }
+        },
+        "repeat_greetings": {
+          "n": 7,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 14,
+            "word_edits": 10,
+            "reference_chars": 49,
+            "char_edits": 34,
+            "wer": 0.714286,
+            "cer": 0.693878
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 14,
+            "word_edits": 12,
+            "reference_chars": 49,
+            "char_edits": 37,
+            "wer": 0.857143,
+            "cer": 0.755102
+          }
+        },
+        "repeat_controls": {
+          "n": 9,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 1,
+            "reference_words": 25,
+            "word_edits": 24,
+            "reference_chars": 78,
+            "char_edits": 68,
+            "wer": 0.96,
+            "cer": 0.871795
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 2,
+            "reference_words": 25,
+            "word_edits": 15,
+            "reference_chars": 78,
+            "char_edits": 40,
+            "wer": 0.6,
+            "cer": 0.512821
+          }
+        },
+        "all_greetings": {
+          "n": 21,
+          "standard": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 42,
+            "word_edits": 30,
+            "reference_chars": 147,
+            "char_edits": 96,
+            "wer": 0.714286,
+            "cer": 0.653061
+          },
+          "short": {
+            "exact": 6,
+            "with_choices": 7,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 6,
+            "includes_greeting": 6,
+            "reference_words": 42,
+            "word_edits": 31,
+            "reference_chars": 147,
+            "char_edits": 98,
+            "wer": 0.738095,
+            "cer": 0.666667
+          }
+        },
+        "all_controls": {
+          "n": 15,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 1,
+            "reference_words": 43,
+            "word_edits": 40,
+            "reference_chars": 135,
+            "char_edits": 117,
+            "wer": 0.930233,
+            "cer": 0.866667
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 3,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 3,
+            "reference_words": 43,
+            "word_edits": 28,
+            "reference_chars": 135,
+            "char_edits": 81,
+            "wer": 0.651163,
+            "cer": 0.6
+          }
+        }
+      },
+      "timing_ms": {
+        "standard": {
+          "median_when_inferred": 645.5,
+          "n": 36
+        },
+        "short": {
+          "median_when_inferred": 643.35,
+          "n": 36
+        }
+      },
+      "by_group": {
+        "greetings": {
+          "ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V5",
+            "V8",
+            "V38",
+            "V39",
+            "V40",
+            "V41",
+            "V4",
+            "V6",
+            "V7",
+            "V9",
+            "V10",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V18",
+            "V42"
+          ],
+          "standard": {
+            "exact": [
+              "V38",
+              "V39",
+              "V40",
+              "V41",
+              "V42"
+            ],
+            "empty": [],
+            "choice_only": []
+          },
+          "short": {
+            "exact": [
+              "V8",
+              "V38",
+              "V39",
+              "V40",
+              "V41",
+              "V42"
+            ],
+            "empty": [],
+            "choice_only": [
+              "V18"
+            ]
+          },
+          "wrong_to_correct": [
+            "V8"
+          ],
+          "empty_to_correct": [],
+          "correct_to_missed": []
+        },
+        "controls": {
+          "ids": [
+            "V43",
+            "V51",
+            "V55",
+            "V44",
+            "V45",
+            "V46",
+            "V11",
+            "V17",
+            "V47",
+            "V48",
+            "V49",
+            "V50",
+            "V54",
+            "V57",
+            "V58"
+          ],
+          "standard": {
+            "exact": [],
+            "empty": [],
+            "choice_only": [],
+            "includes_greeting": [
+              "V48"
+            ]
+          },
+          "short": {
+            "exact": [
+              "V48",
+              "V49"
+            ],
+            "empty": [],
+            "choice_only": [
+              "V46"
+            ],
+            "includes_greeting": [
+              "V51",
+              "V11",
+              "V57"
+            ]
+          },
+          "wrong_to_correct": [
+            "V48",
+            "V49"
+          ],
+          "empty_to_correct": [],
+          "correct_to_missed": []
+        }
+      }
+    },
+    "vi-rest": {
+      "language": "vi",
+      "fps_assumption": null,
+      "repeated_endpoints": true,
+      "five_words": false,
+      "group": "both",
+      "report": {
+        "check_greetings": {
+          "n": 5,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 10,
+            "word_edits": 11,
+            "reference_chars": 35,
+            "char_edits": 35,
+            "wer": 1.1,
+            "cer": 1.0
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 10,
+            "word_edits": 9,
+            "reference_chars": 35,
+            "char_edits": 29,
+            "wer": 0.9,
+            "cer": 0.828571
+          }
+        },
+        "check_controls": {
+          "n": 3,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 9,
+            "word_edits": 8,
+            "reference_chars": 27,
+            "char_edits": 25,
+            "wer": 0.888889,
+            "cer": 0.925926
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 1,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 9,
+            "word_edits": 3,
+            "reference_chars": 27,
+            "char_edits": 9,
+            "wer": 0.333333,
+            "cer": 0.333333
+          }
+        },
+        "dev_greetings": {
+          "n": 9,
+          "standard": {
+            "exact": 4,
+            "with_choices": 4,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 4,
+            "includes_greeting": 4,
+            "reference_words": 18,
+            "word_edits": 9,
+            "reference_chars": 63,
+            "char_edits": 27,
+            "wer": 0.5,
+            "cer": 0.428571
+          },
+          "short": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 18,
+            "word_edits": 10,
+            "reference_chars": 63,
+            "char_edits": 32,
+            "wer": 0.555556,
+            "cer": 0.507937
+          }
+        },
+        "dev_controls": {
+          "n": 3,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 9,
+            "word_edits": 9,
+            "reference_chars": 30,
+            "char_edits": 28,
+            "wer": 1.0,
+            "cer": 0.933333
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 1,
+            "reference_words": 9,
+            "word_edits": 10,
+            "reference_chars": 30,
+            "char_edits": 32,
+            "wer": 1.111111,
+            "cer": 1.066667
+          }
+        },
+        "repeat_greetings": {
+          "n": 7,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 14,
+            "word_edits": 10,
+            "reference_chars": 49,
+            "char_edits": 34,
+            "wer": 0.714286,
+            "cer": 0.693878
+          },
+          "short": {
+            "exact": 1,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 14,
+            "word_edits": 12,
+            "reference_chars": 49,
+            "char_edits": 37,
+            "wer": 0.857143,
+            "cer": 0.755102
+          }
+        },
+        "repeat_controls": {
+          "n": 9,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 25,
+            "word_edits": 24,
+            "reference_chars": 78,
+            "char_edits": 63,
+            "wer": 0.96,
+            "cer": 0.807692
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 3,
+            "reference_words": 25,
+            "word_edits": 14,
+            "reference_chars": 78,
+            "char_edits": 38,
+            "wer": 0.56,
+            "cer": 0.487179
+          }
+        },
+        "all_greetings": {
+          "n": 21,
+          "standard": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 42,
+            "word_edits": 30,
+            "reference_chars": 147,
+            "char_edits": 96,
+            "wer": 0.714286,
+            "cer": 0.653061
+          },
+          "short": {
+            "exact": 6,
+            "with_choices": 7,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 6,
+            "includes_greeting": 6,
+            "reference_words": 42,
+            "word_edits": 31,
+            "reference_chars": 147,
+            "char_edits": 98,
+            "wer": 0.738095,
+            "cer": 0.666667
+          }
+        },
+        "all_controls": {
+          "n": 15,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 43,
+            "word_edits": 41,
+            "reference_chars": 135,
+            "char_edits": 116,
+            "wer": 0.953488,
+            "cer": 0.859259
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 3,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 4,
+            "reference_words": 43,
+            "word_edits": 27,
+            "reference_chars": 135,
+            "char_edits": 79,
+            "wer": 0.627907,
+            "cer": 0.585185
+          }
+        }
+      },
+      "native_rate": false,
+      "timing_ms": {
+        "standard": {
+          "median_when_inferred": 423.15,
+          "n": 36
+        },
+        "short": {
+          "median_when_inferred": 398.75,
+          "n": 36
+        }
+      },
+      "by_group": {
+        "greetings": {
+          "ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V5",
+            "V8",
+            "V38",
+            "V39",
+            "V40",
+            "V41",
+            "V4",
+            "V6",
+            "V7",
+            "V9",
+            "V10",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V18",
+            "V42"
+          ],
+          "standard": {
+            "exact": [
+              "V38",
+              "V39",
+              "V40",
+              "V41",
+              "V42"
+            ],
+            "empty": [],
+            "choice_only": []
+          },
+          "short": {
+            "exact": [
+              "V8",
+              "V38",
+              "V39",
+              "V40",
+              "V41",
+              "V42"
+            ],
+            "empty": [],
+            "choice_only": [
+              "V18"
+            ]
+          },
+          "wrong_to_correct": [
+            "V8"
+          ],
+          "empty_to_correct": [],
+          "correct_to_missed": []
+        },
+        "controls": {
+          "ids": [
+            "V43",
+            "V51",
+            "V55",
+            "V44",
+            "V45",
+            "V46",
+            "V11",
+            "V17",
+            "V47",
+            "V48",
+            "V49",
+            "V50",
+            "V54",
+            "V57",
+            "V58"
+          ],
+          "standard": {
+            "exact": [],
+            "empty": [],
+            "choice_only": [],
+            "includes_greeting": [
+              "V57"
+            ]
+          },
+          "short": {
+            "exact": [
+              "V48",
+              "V49"
+            ],
+            "empty": [],
+            "choice_only": [
+              "V46"
+            ],
+            "includes_greeting": [
+              "V51",
+              "V11",
+              "V54",
+              "V57"
+            ]
+          },
+          "wrong_to_correct": [
+            "V48",
+            "V49"
+          ],
+          "empty_to_correct": [],
+          "correct_to_missed": []
+        }
+      }
+    },
+    "vi": {
+      "language": "vi",
+      "fps_assumption": null,
+      "repeated_endpoints": false,
+      "five_words": false,
+      "group": "both",
+      "report": {
+        "check_greetings": {
+          "n": 5,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 3,
+            "no_segment": 2,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 10,
+            "word_edits": 10,
+            "reference_chars": 35,
+            "char_edits": 34,
+            "wer": 1.0,
+            "cer": 0.971429
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 10,
+            "word_edits": 9,
+            "reference_chars": 35,
+            "char_edits": 30,
+            "wer": 0.9,
+            "cer": 0.857143
+          }
+        },
+        "check_controls": {
+          "n": 3,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 9,
+            "word_edits": 3,
+            "reference_chars": 27,
+            "char_edits": 10,
+            "wer": 0.333333,
+            "cer": 0.37037
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 1,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 0,
+            "reference_words": 9,
+            "word_edits": 3,
+            "reference_chars": 27,
+            "char_edits": 9,
+            "wer": 0.333333,
+            "cer": 0.333333
+          }
+        },
+        "dev_greetings": {
+          "n": 9,
+          "standard": {
+            "exact": 4,
+            "with_choices": 4,
+            "empty": 3,
+            "no_segment": 3,
+            "read_greeting": 4,
+            "includes_greeting": 4,
+            "reference_words": 18,
+            "word_edits": 10,
+            "reference_chars": 63,
+            "char_edits": 33,
+            "wer": 0.555556,
+            "cer": 0.52381
+          },
+          "short": {
+            "exact": 6,
+            "with_choices": 6,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 6,
+            "includes_greeting": 6,
+            "reference_words": 18,
+            "word_edits": 8,
+            "reference_chars": 63,
+            "char_edits": 26,
+            "wer": 0.444444,
+            "cer": 0.412698
+          }
+        },
+        "dev_controls": {
+          "n": 3,
+          "standard": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 9,
+            "word_edits": 10,
+            "reference_chars": 30,
+            "char_edits": 33,
+            "wer": 1.111111,
+            "cer": 1.1
+          },
+          "short": {
+            "exact": 0,
+            "with_choices": 0,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 0,
+            "includes_greeting": 1,
+            "reference_words": 9,
+            "word_edits": 10,
+            "reference_chars": 30,
+            "char_edits": 32,
+            "wer": 1.111111,
+            "cer": 1.066667
+          }
+        },
+        "repeat_greetings": {
+          "n": 7,
+          "standard": {
+            "exact": 1,
+            "with_choices": 1,
+            "empty": 4,
+            "no_segment": 4,
+            "read_greeting": 1,
+            "includes_greeting": 1,
+            "reference_words": 14,
+            "word_edits": 12,
+            "reference_chars": 49,
+            "char_edits": 41,
+            "wer": 0.857143,
+            "cer": 0.836735
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 2,
+            "includes_greeting": 2,
+            "reference_words": 14,
+            "word_edits": 10,
+            "reference_chars": 49,
+            "char_edits": 32,
+            "wer": 0.714286,
+            "cer": 0.653061
+          }
+        },
+        "repeat_controls": {
+          "n": 9,
+          "standard": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 2,
+            "reference_words": 25,
+            "word_edits": 12,
+            "reference_chars": 78,
+            "char_edits": 34,
+            "wer": 0.48,
+            "cer": 0.435897
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 3,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 3,
+            "reference_words": 25,
+            "word_edits": 14,
+            "reference_chars": 78,
+            "char_edits": 38,
+            "wer": 0.56,
+            "cer": 0.487179
+          }
+        },
+        "all_greetings": {
+          "n": 21,
+          "standard": {
+            "exact": 5,
+            "with_choices": 5,
+            "empty": 10,
+            "no_segment": 9,
+            "read_greeting": 5,
+            "includes_greeting": 5,
+            "reference_words": 42,
+            "word_edits": 32,
+            "reference_chars": 147,
+            "char_edits": 108,
+            "wer": 0.761905,
+            "cer": 0.734694
+          },
+          "short": {
+            "exact": 8,
+            "with_choices": 8,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 8,
+            "includes_greeting": 8,
+            "reference_words": 42,
+            "word_edits": 27,
+            "reference_chars": 147,
+            "char_edits": 88,
+            "wer": 0.642857,
+            "cer": 0.598639
+          }
+        },
+        "all_controls": {
+          "n": 15,
+          "standard": {
+            "exact": 2,
+            "with_choices": 2,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 2,
+            "includes_greeting": 3,
+            "reference_words": 43,
+            "word_edits": 25,
+            "reference_chars": 135,
+            "char_edits": 77,
+            "wer": 0.581395,
+            "cer": 0.57037
+          },
+          "short": {
+            "exact": 2,
+            "with_choices": 4,
+            "empty": 0,
+            "no_segment": 0,
+            "read_greeting": 1,
+            "includes_greeting": 4,
+            "reference_words": 43,
+            "word_edits": 27,
+            "reference_chars": 135,
+            "char_edits": 79,
+            "wer": 0.627907,
+            "cer": 0.585185
+          }
+        }
+      },
+      "native_rate": false,
+      "timing_ms": {
+        "standard": {
+          "median_when_inferred": 283.9,
+          "n": 27
+        },
+        "short": {
+          "median_when_inferred": 394.85,
+          "n": 36
+        }
+      },
+      "by_group": {
+        "greetings": {
+          "ids": [
+            "V1",
+            "V2",
+            "V3",
+            "V5",
+            "V8",
+            "V38",
+            "V39",
+            "V40",
+            "V41",
+            "V4",
+            "V6",
+            "V7",
+            "V9",
+            "V10",
+            "V12",
+            "V13",
+            "V14",
+            "V15",
+            "V16",
+            "V18",
+            "V42"
+          ],
+          "standard": {
+            "exact": [
+              "V38",
+              "V39",
+              "V40",
+              "V41",
+              "V42"
+            ],
+            "empty": [
+              "V1",
+              "V2",
+              "V8",
+              "V4",
+              "V6",
+              "V10",
+              "V13",
+              "V14",
+              "V16",
+              "V18"
+            ],
+            "choice_only": []
+          },
+          "short": {
+            "exact": [
+              "V2",
+              "V8",
+              "V38",
+              "V39",
+              "V40",
+              "V41",
+              "V14",
+              "V42"
+            ],
+            "empty": [],
+            "choice_only": []
+          },
+          "wrong_to_correct": [],
+          "empty_to_correct": [
+            "V2",
+            "V8",
+            "V14"
+          ],
+          "correct_to_missed": []
+        },
+        "controls": {
+          "ids": [
+            "V43",
+            "V51",
+            "V55",
+            "V44",
+            "V45",
+            "V46",
+            "V11",
+            "V17",
+            "V47",
+            "V48",
+            "V49",
+            "V50",
+            "V54",
+            "V57",
+            "V58"
+          ],
+          "standard": {
+            "exact": [
+              "V48",
+              "V49"
+            ],
+            "empty": [],
+            "choice_only": [],
+            "includes_greeting": [
+              "V51",
+              "V11",
+              "V57"
+            ]
+          },
+          "short": {
+            "exact": [
+              "V48",
+              "V49"
+            ],
+            "empty": [],
+            "choice_only": [
+              "V46",
+              "V17"
+            ],
+            "includes_greeting": [
+              "V51",
+              "V11",
+              "V54",
+              "V57"
+            ]
+          },
+          "wrong_to_correct": [],
+          "empty_to_correct": [],
+          "correct_to_missed": []
+        }
+      }
+    }
+  }
+}

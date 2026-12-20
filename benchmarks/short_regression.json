@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-19",
+  "notes": "A new run with short phrase support enabled. Some file tests overlapped local unit tests or other offline measurements. No desktop application run.",
+  "physical_camera": false,
+  "reports": {
+    "address": {
+      "at": 249149.0,
+      "average_fps_worker": 38.27596816502719,
+      "backend": "CPU",
+      "backend_requested": "cpu",
+      "cancelled": false,
+      "cer": 0.13477431659249842,
+      "char_edits": 424,
+      "child_peak_mib": 605.74609375,
+      "cues": 41,
+      "decoder": "ctc",
+      "dropped": 0,
+      "dropped_segments": 0,
+      "elapsed": 162.76531459999387,
+      "end_to_end_ms": {
+        "median": 1609.3148500003736,
+        "p95": 2276.235020003514
+      },
+      "inference_ms": {
+        "median": 1310.275299998466,
+        "p95": 2121.5800099962507
+      },
+      "load_ms": 2359.260400000494,
+      "max_queue_observed": 3,
+      "media": {
+        "codec": "vp9",
+        "duration_ms": 249268,
+        "fps": 29.97,
+        "height": 480,
+        "width": 854
+      },
+      "moving_count": 5062,
+      "name": "Auto-AVSR · LRS3 INT8",
+      "preview_samples": 3513,
+      "processed": 6230,
+      "quality": "balanced",
+      "real_time_factor": 0.6571120240063142,
+      "reference_chars": 3146,
+      "reference_words": 669,
+      "rss_mib_by_progress_percent": {
+        "10": 383.8,
+        "100": 254.8,
+        "20": 351.9,
+        "30": 287.3,
+        "40": 288.5,
+        "50": 284.1,
+        "60": 321.0,
+        "70": 279.4,
+        "80": 285.4,
+        "90": 279.5
+      },
+      "sampled_out": 1238,
+      "score_kinds": {
+        "ctc_mean_logp_emitted": 35,
+        "ctc_sequence_logp": 6
+      },
+      "segments": 42,
+      "short_phrases": true,
+      "skipped_segments": 0,
+      "tracking_ms": {
+        "median": 25.383200001670048,
+        "p95": 43.002680002246045
+      },
+      "usable": 5766,
+      "wall_s": 163.79700000000594,
+      "wer": 0.21076233183856502,
+      "word_edits": 141
+    },
+    "cdc-en": {
+      "at": 59867.00000000001,
+      "average_fps_worker": 40.4753117998583,
+      "backend": "CPU",
+      "backend_requested": "cpu",
+      "cancelled": false,
+      "cer": 0.7803547066848567,
+      "char_edits": 572,
+      "child_peak_mib": 465.57421875,
+      "cues": 9,
+      "decoder": "ctc",
+      "dropped": 0,
+      "dropped_segments": 0,
+      "elapsed": 37.010215200003586,
+      "end_to_end_ms": {
+        "median": 842.1302500064485,
+        "p95": 1853.8442749959358
+      },
+      "inference_ms": {
+        "median": 676.9816500018351,
+        "p95": 1117.3567499972705
+      },
+      "load_ms": 2619.104500001413,
+      "max_queue_observed": 3,
+      "media": {
+        "codec": "vp8",
+        "duration_ms": 59957,
+        "fps": 30.0,
+        "height": 360,
+        "width": 540
+      },
+      "moving_count": 491,
+      "name": "Auto-AVSR · LRS3 INT8",
+      "preview_samples": 744,
+      "processed": 1498,
+      "quality": "balanced",
+      "real_time_factor": 0.6421268575812665,
+      "reference_chars": 733,
+      "reference_words": 156,
+      "rss_mib_by_progress_percent": {
+        "10": 384.2,
+        "100": 344.2,
+        "20": 388.6,
+        "30": 334.3,
+        "40": 365.8,
+        "50": 342.1,
+        "60": 336.8,
+        "70": 311.2,
+        "80": 308.3,
+        "90": 310.5
+      },
+      "sampled_out": 299,
+      "score_kinds": {
+        "ctc_mean_logp_emitted": 6,
+        "ctc_sequence_logp": 3
+      },
+      "segments": 16,
+      "short_phrases": true,
+      "skipped_segments": 0,
+      "tracking_ms": {
+        "median": 21.834400002262555,
+        "p95": 35.96696999447886
+      },
+      "usable": 751,
+      "wall_s": 38.5,
+      "wer": 0.8974358974358975,
+      "word_edits": 140
+    },
+    "stream-en": {
+      "at": 59826.0,
+      "cancelled": false,
+      "cues": 12,
+      "dropped": 0,
+      "dropped_segments": 0,
+      "elapsed": 64.62103280000156,
+      "end_to_end_ms": {
+        "median": 879.408599997987,
+        "p95": 1050.2524799987439
+      },
+      "file_fps": 29.97002997002997,
+      "frame_ms": {
+        "median": 19.873750003171153,
+        "p95": 31.658449995302348
+      },
+      "latency_ms": {
+        "median": 843.8604999973904,
+        "p95": 959.0907800040441
+      },
+      "model": "auto-avsr-en",
+      "moving_count": 1675,
+      "observed_preview_fps": 29.969993968496997,
+      "peak_mib": 562.6484375,
+      "preview_samples": 1794,
+      "processed": 1794,
+      "processing_fps": {
+        "median": 29.96640574660563,
+        "p95": 30.209271721669523
+      },
+      "queue_high_water": 1,
+      "sampled_out": 0,
+      "segments": 13,
+      "skipped_segments": 0,
+      "source": "paced video file, no physical camera, no UI",
+      "supplied": 1794,
+      "supplied_fps": 29.969993968496997,
+      "supply_s": 59.826505199991516,
+      "time_to_input_s": 4.084115900011966,
+      "tracking_ms": {
+        "median": 19.05560000159312,
+        "p95": 29.163330006849716
+      },
+      "type": "done",
+      "usable": 1787
+    },
+    "stream-vi": {
+      "at": 8320.0,
+      "cancelled": false,
+      "cues": 3,
+      "dropped": 1,
+      "dropped_segments": 0,
+      "elapsed": 16.758052400007728,
+      "end_to_end_ms": {
+        "median": 1737.4904000025708,
+        "p95": 2368.6024399939924
+      },
+      "file_fps": 25.0,
+      "frame_ms": {
+        "median": 22.886250000738073,
+        "p95": 76.23885499924647
+      },
+      "latency_ms": {
+        "median": 1714.0373000002,
+        "p95": 1810.4787800068152
+      },
+      "model": "vietlip-so17",
+      "moving_count": 193,
+      "observed_preview_fps": 24.878813496110606,
+      "peak_mib": 1071.46484375,
+      "preview_samples": 208,
+      "processed": 208,
+      "processing_fps": {
+        "median": 24.967169500171217,
+        "p95": 26.029157673930797
+      },
+      "queue_high_water": 3,
+      "sampled_out": 0,
+      "segments": 3,
+      "skipped_segments": 0,
+      "source": "paced video file, no physical camera, no UI",
+      "supplied": 209,
+      "supplied_fps": 24.99842317638037,
+      "supply_s": 8.320524800001294,
+      "time_to_input_s": 5.690795300004538,
+      "tracking_ms": {
+        "median": 22.21165000082692,
+        "p95": 38.353820000338594
+      },
+      "type": "done",
+      "usable": 208
+    },
+    "ui-en": {
+      "cues": 9,
+      "event_gap_ms": {
+        "max": 85.8384000021033,
+        "p50": 17.20460000797175,
+        "p95": 40.41780000261497,
+        "p99": 50.60539999976754
+      },
+      "gaps_above_100ms": 0,
+      "max_combined_rss_mib": 626.94921875,
+      "max_parent_rss_mib": 93.44140625,
+      "mode": "offscreen 1290x800, no physical camera",
+      "model": "auto-avsr-en",
+      "offscreen_render_ms": {
+        "max": 70.8948999963468,
+        "p50": 19.629800008260645,
+        "p95": 34.90830000373535,
+        "p99": 44.865100004244596
+      },
+      "qt_probe_interval_ms": 16,
+      "renders": 875,
+      "timer_events": 2155,
+      "wall_s": 45.34450800000923
+    },
+    "ui-vi": {
+      "cues": 2,
+      "event_gap_ms": {
+        "max": 56.25579999468755,
+        "p50": 16.079499997431412,
+        "p95": 29.999799997312948,
+        "p99": 36.85060000861995
+      },
+      "gaps_above_100ms": 0,
+      "max_combined_rss_mib": 1058.8203125,
+      "max_parent_rss_mib": 92.0,
+      "mode": "offscreen 1290x800, no physical camera",
+      "model": "vietlip-so17",
+      "offscreen_render_ms": {
+        "max": 52.039200003491715,
+        "p50": 17.784800002118573,
+        "p95": 24.142399997799657,
+        "p99": 49.25860000366811
+      },
+      "qt_probe_interval_ms": 16,
+      "renders": 112,
+      "timer_events": 906,
+      "wall_s": 15.300001299998257
+    },
+    "vlr-beam": {
+      "benchmark": "VLR-6 · labels from ASR",
+      "clips": [
+        {
+          "cer": 0.18840579710144928,
+          "char_edits": 13,
+          "cues": 1,
+          "duration_ms": 5137,
+          "elapsed_s": 9.569,
+          "inference_ms": [
+            5669.7
+          ],
+          "part": 1,
+          "processed": 129,
+          "reference_chars": 69,
+          "reference_words": 20,
+          "score_kinds": [
+            "joint_log_score_per_token"
+          ],
+          "segment_frames": [
+            129
+          ],
+          "usable": 129,
+          "wer": 0.3,
+          "word_edits": 6
+        },
+        {
+          "cer": 0.2898550724637681,
+          "char_edits": 20,
+          "cues": 1,
+          "duration_ms": 4655,
+          "elapsed_s": 4.31,
+          "inference_ms": [
+            2100.5
+          ],
+          "part": 2,
+          "processed": 116,
+          "reference_chars": 69,
+          "reference_words": 20,
+          "score_kinds": [
+            "joint_log_score_per_token"
+          ],
+          "segment_frames": [
+            97
+          ],
+          "usable": 97,
+          "wer": 0.3,
+          "word_edits": 6
+        },
+        {
+          "cer": 1.0,
+          "char_edits": 60,
+          "cues": 0,
+          "duration_ms": 7333,
+          "elapsed_s": 0.863,
+          "inference_ms": [],
+          "part": 3,
+          "processed": 183,
+          "reference_chars": 60,
+          "reference_words": 20,
+          "score_kinds": [],
+          "segment_frames": [],
+          "usable": 0,
+          "wer": 1.0,
+          "word_edits": 20
+        },
+        {
+          "cer": 0.028985507246376812,
+          "char_edits": 2,
+          "cues": 1,
+          "duration_ms": 5000,
+          "elapsed_s": 5.779,
+          "inference_ms": [
+            2720.9
+          ],
+          "part": 4,
+          "processed": 115,
+          "reference_chars": 69,
+          "reference_words": 20,
+          "score_kinds": [
+            "joint_log_score_per_token"
+          ],
+          "segment_frames": [
+            125
+          ],
+          "usable": 115,
+          "wer": 0.05,
+          "word_edits": 1
+        },
+        {
+          "cer": 0.14705882352941177,
+          "char_edits": 10,
+          "cues": 2,
+          "duration_ms": 8360,
+          "elapsed_s": 7.015,
+          "inference_ms": [
+            842.3,
+            2125.1
+          ],
+          "part": 5,
+          "processed": 209,
+          "reference_chars": 68,
+          "reference_words": 20,
+          "score_kinds": [
+            "joint_log_score_per_token",
+            "joint_log_score_per_token"
+          ],
+          "segment_frames": [
+            56,
+            153
+          ],
+          "usable": 209,
+          "wer": 0.2,
+          "word_edits": 4
+        },
+        {
+          "cer": 0.13636363636363635,
+          "char_edits": 9,
+          "cues": 4,
+          "duration_ms": 9283,
+          "elapsed_s": 8.234,
+          "inference_ms": [
+            402.0,
+            1715.1,
+            595.8,
+            408.2
+          ],
+          "part": 6,
+          "processed": 232,
+          "reference_chars": 66,
+          "reference_words": 20,
+          "score_kinds": [
+            "joint_log_score_per_token",
+            "joint_log_score_per_token",
+            "joint_log_score_per_token",
+            "joint_log_score_per_token"
+          ],
+          "segment_frames": [
+            22,
+            134,
+            40,
+            23
+          ],
+          "usable": 232,
+          "wer": 0.2,
+          "word_edits": 4
+        }
+      ],
+      "decoder": "beam",
+      "load_s": 5.547,
+      "peak_mib": 1131.1,
+      "quality": "balanced",
+      "short_phrases": true,
+      "total": {
+        "cer": 0.28428927680798005,
+        "char_edits": 114,
+        "cues": 9,
+        "duration_ms": 39768,
+        "processed": 984,
+        "reference_chars": 401,
+        "reference_words": 120,
+        "usable": 782,
+        "wer": 0.3416666666666667,
+        "word_edits": 41
+      }
+    },
+    "vlr-ctc": {
+      "benchmark": "VLR-6 · labels from ASR",
+      "clips": [
+        {
+          "cer": 0.15942028985507245,
+          "char_edits": 11,
+          "cues": 1,
+          "duration_ms": 5137,
+          "elapsed_s": 8.315,
+          "inference_ms": [
+            3975.3
+          ],
+          "part": 1,
+          "processed": 129,
+          "reference_chars": 69,
+          "reference_words": 20,
+          "score_kinds": [
+            "ctc_mean_logp_emitted"
+          ],
+          "segment_frames": [
+            129
+          ],
+          "usable": 129,
+          "wer": 0.25,
+          "word_edits": 5
+        },
+        {
+          "cer": 0.2898550724637681,
+          "char_edits": 20,
+          "cues": 1,
+          "duration_ms": 4655,
+          "elapsed_s": 3.456,
+          "inference_ms": [
+            1041.4
+          ],
+          "part": 2,
+          "processed": 116,
+          "reference_chars": 69,
+          "reference_words": 20,
+          "score_kinds": [
+            "ctc_mean_logp_emitted"
+          ],
+          "segment_frames": [
+            97
+          ],
+          "usable": 97,
+          "wer": 0.3,
+          "word_edits": 6
+        },
+        {
+          "cer": 1.0,
+          "char_edits": 60,
+          "cues": 0,
+          "duration_ms": 7333,
+          "elapsed_s": 0.811,
+          "inference_ms": [],
+          "part": 3,
+          "processed": 183,
+          "reference_chars": 60,
+          "reference_words": 20,
+          "score_kinds": [],
+          "segment_frames": [],
+          "usable": 0,
+          "wer": 1.0,
+          "word_edits": 20
+        },
+        {
+          "cer": 0.07246376811594203,
+          "char_edits": 5,
+          "cues": 1,
+          "duration_ms": 5000,
+          "elapsed_s": 4.297,
+          "inference_ms": [
+            1605.2
+          ],
+          "part": 4,
+          "processed": 115,
+          "reference_chars": 69,
+          "reference_words": 20,
+          "score_kinds": [
+            "ctc_mean_logp_emitted"
+          ],
+          "segment_frames": [
+            125
+          ],
+          "usable": 115,
+          "wer": 0.1,
+          "word_edits": 2
+        },
+        {
+          "cer": 0.22058823529411764,
+          "char_edits": 15,
+          "cues": 2,
+          "duration_ms": 8360,
+          "elapsed_s": 6.522,
+          "inference_ms": [
+            658.2,
+            1457.2
+          ],
+          "part": 5,
+          "processed": 209,
+          "reference_chars": 68,
+          "reference_words": 20,
+          "score_kinds": [
+            "ctc_mean_logp_emitted",
+            "ctc_mean_logp_emitted"
+          ],
+          "segment_frames": [
+            56,
+            153
+          ],
+          "usable": 209,
+          "wer": 0.3,
+          "word_edits": 6
+        },
+        {
+          "cer": 0.13636363636363635,
+          "char_edits": 9,
+          "cues": 4,
+          "duration_ms": 9283,
+          "elapsed_s": 9.191,
+          "inference_ms": [
+            1675.7,
+            1602.7,
+            916.5,
+            535.4
+          ],
+          "part": 6,
+          "processed": 232,
+          "reference_chars": 66,
+          "reference_words": 20,
+          "score_kinds": [
+            "ctc_context_score",
+            "ctc_mean_logp_emitted",
+            "ctc_context_score",
+            "ctc_context_score"
+          ],
+          "segment_frames": [
+            22,
+            134,
+            40,
+            23
+          ],
+          "usable": 232,
+          "wer": 0.15,
+          "word_edits": 3
+        }
+      ],
+      "decoder": "ctc",
+      "load_s": 5.497,
+      "peak_mib": 1036.1,
+      "quality": "balanced",
+      "short_phrases": true,
+      "total": {
+        "cer": 0.29925187032418954,
+        "char_edits": 120,
+        "cues": 9,
+        "duration_ms": 39768,
+        "processed": 984,
+        "reference_chars": 401,
+        "reference_words": 120,
+        "usable": 782,
+        "wer": 0.35,
+        "word_edits": 42
+      }
+    }
+  },
+  "short_phrases": true,
+  "source_report": "../docs/BENCHMARK_REPORT.md",
+  "timing_replay_60hz": {
+    "comparison": {
+      "keys": [
+        "F04-09",
+        "F07-09",
+        "M01-09",
+        "F02-09",
+        "F05-08",
+        "F08-09",
+        "M02-09",
+        "M04-09-02",
+        "V2",
+        "V8",
+        "V14",
+        "V38",
+        "V42",
+        "V54",
+        "V17",
+        "V48"
+      ],
+      "notes": "Exploratory 16 selected inputs, including the eight above. Fresh high quality tracking, fixed image scale, CTC short mode, nearest image and repeated still margins. No generalization to hardware.",
+      "policies": {
+        "base": {
+          "char_edits": 39,
+          "exact": [
+            "F07-09",
+            "M01-09",
+            "F05-08",
+            "M02-09",
+            "M04-09-02",
+            "V14",
+            "V38",
+            "V42"
+          ],
+          "method": "All ticks",
+          "reference_chars": 99,
+          "reference_words": 26,
+          "word_edits": 15
+        },
+        "cap": {
+          "char_edits": 49,
+          "exact": [
+            "F04-09",
+            "M01-09",
+            "F05-08",
+            "M02-09",
+            "M04-09-02",
+            "V38",
+            "V42"
+          ],
+          "method": "Sample nearest 25 Hz",
+          "reference_chars": 99,
+          "reference_words": 26,
+          "word_edits": 15
+        },
+        "dedup": {
+          "char_edits": 34,
+          "exact": [
+            "F04-09",
+            "F07-09",
+            "M01-09",
+            "F05-08",
+            "M04-09-02",
+            "V8",
+            "V38",
+            "V42",
+            "V17"
+          ],
+          "method": "Skip equal source indices until 80 ms",
+          "reference_chars": 99,
+          "reference_words": 26,
+          "word_edits": 12
+        },
+        "half": {
+          "char_edits": 38,
+          "exact": [
+            "F04-09",
+            "M01-09",
+            "F05-08",
+            "M02-09",
+            "M04-09-02",
+            "V2",
+            "V38",
+            "V42",
+            "V48"
+          ],
+          "method": "Keep every second tick",
+          "reference_chars": 99,
+          "reference_words": 26,
+          "word_edits": 10
+        }
+      }
+    },
+    "note": "Selected examples. Nearest real RGB frames at nominal 60 Hz with repeated endpoints using an injected camera source. No wall clock pacing. Does not evaluate hardware or 1080p detail.",
+    "selection": {
+      "F02-09": {
+        "original": 10,
+        "short": {
+          "cer": 1.0,
+          "char_edits": 5,
+          "reference_chars": 5,
+          "reference_words": 1,
+          "wer": 2.0,
+          "word_edits": 2
+        },
+        "standard": {
+          "cer": 1.0,
+          "char_edits": 5,
+          "reference_chars": 5,
+          "reference_words": 1,
+          "wer": 1.0,
+          "word_edits": 1
+        },
+        "ticks": 133,
+        "usable": 133
+      },
+      "F04-09": {
+        "original": 13,
+        "short": {
+          "cer": 1.0,
+          "char_edits": 5,
+          "reference_chars": 5,
+          "reference_words": 1,
+          "wer": 2.0,
+          "word_edits": 2
+        },
+        "standard": {
+          "cer": 1.0,
+          "char_edits": 5,
+          "reference_chars": 5,
+          "reference_words": 1,
+          "wer": 1.0,
+          "word_edits": 1
+        },
+        "ticks": 145,
+        "usable": 145
+      },
+      "F07-09": {
+        "original": 12,
+        "short": {
+          "cer": 0.0,
+          "char_edits": 0,
+          "reference_chars": 5,
+          "reference_words": 1,
+          "wer": 0.0,
+          "word_edits": 0
+        },
+        "standard": {
+          "cer": 1.6,
+          "char_edits": 8,
+          "reference_chars": 5,
+          "reference_words": 1,
+          "wer": 3.0,
+          "word_edits": 3
+        },
+        "ticks": 141,
+        "usable": 141
+      },
+      "M01-09": {
+        "original": 13,
+        "short": {
+          "cer": 0.0,
+          "char_edits": 0,
+          "reference_chars": 5,
+          "reference_words": 1,
+          "wer": 0.0,
+          "word_edits": 0
+        },
+        "standard": {
+          "cer": 0.0,
+          "char_edits": 0,
+          "reference_chars": 5,
+          "reference_words": 1,
+          "wer": 0.0,
+          "word_edits": 0
+        },
+        "ticks": 145,
+        "usable": 107
+      },
+      "V14": {
+        "original": 9,
+        "short": {
+          "cer": 0.0,
+          "char_edits": 0,
+          "reference_chars": 7,
+          "reference_words": 2,
+          "wer": 0.0,
+          "word_edits": 0
+        },
+        "standard": {
+          "cer": 1.0,
+          "char_edits": 7,
+          "reference_chars": 7,
+          "reference_words": 2,
+          "wer": 1.0,
+          "word_edits": 2
+        },
+        "ticks": 116,
+        "usable": 116
+      },
+      "V2": {
+        "original": 11,
+        "short": {
+          "cer": 0.8571428571428571,
+          "char_edits": 6,
+          "reference_chars": 7,
+          "reference_words": 2,
+          "wer": 1.0,
+          "word_edits": 2
+        },
+        "standard": {
+          "cer": 1.0,
+          "char_edits": 7,
+          "reference_chars": 7,
+          "reference_words": 2,
+          "wer": 1.0,
+          "word_edits": 2
+        },
+        "ticks": 121,
+        "usable": 121
+      },
+      "V38": {
+        "original": 26,
+        "short": {
+          "cer": 0.0,
+          "char_edits": 0,
+          "reference_chars": 7,
+          "reference_words": 2,
+          "wer": 0.0,
+          "word_edits": 0
+        },
+        "standard": {
+          "cer": 0.0,
+          "char_edits": 0,
+          "reference_chars": 7,
+          "reference_words": 2,
+          "wer": 0.0,
+          "word_edits": 0
+        },
+        "ticks": 149,
+        "usable": 149
+      },
+      "V8": {
+        "original": 11,
+        "short": {
+          "cer": 1.0,
+          "char_edits": 7,
+          "reference_chars": 7,
+          "reference_words": 2,
+          "wer": 1.0,
+          "word_edits": 2
+        },
+        "standard": {
+          "cer": 0.8571428571428571,
+          "char_edits": 6,
+          "reference_chars": 7,
+          "reference_words": 2,
+          "wer": 1.0,
+          "word_edits": 2
+        },
+        "ticks": 123,
+        "usable": 123
+      }
+    }
+  }
+}

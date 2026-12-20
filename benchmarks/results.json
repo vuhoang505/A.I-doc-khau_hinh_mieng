@@ -1,0 +1,778 @@
+{
+  "date": "2026-12-19",
+  "platform": "Windows x64 • AMD Ryzen 5 7535HS • 7.19 GiB",
+  "notes": "Local runs. The live file replay was repeated for both models. See docs/BENCHMARK_REPORT.md for protocols and limitations.",
+  "reports": {
+    "psa-cpu": {
+      "backend_requested": "cpu",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "duration_ms": 59915,
+        "fps": 29.97003,
+        "codec": "vp9"
+      },
+      "name": "Auto-AVSR · LRS3 INT8",
+      "backend": "CPU",
+      "load_ms": 2513.4591,
+      "processed": 1497,
+      "usable": 1491,
+      "moving_count": 1371,
+      "dropped": 0,
+      "sampled_out": 297,
+      "segments": 10,
+      "cues": 10,
+      "skipped_segments": 0,
+      "dropped_segments": 0,
+      "at": 59826,
+      "elapsed": 38.255594,
+      "cancelled": false,
+      "wall_s": 39.235,
+      "decoder": "ctc",
+      "quality": "balanced",
+      "real_time_factor": 0.654844,
+      "average_fps_worker": 39.131532,
+      "child_peak_mib": 616.34375,
+      "max_queue_observed": 3,
+      "preview_samples": 780,
+      "inference_ms": {
+        "median": 1312.258,
+        "p95": 1620.564095
+      },
+      "tracking_ms": {
+        "median": 20.75075,
+        "p95": 33.613085
+      },
+      "end_to_end_ms": {
+        "median": 1418.1577,
+        "p95": 1744.210555
+      }
+    },
+    "psa-gpu": {
+      "backend_requested": "gpu",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "duration_ms": 59915,
+        "fps": 29.97003,
+        "codec": "vp9"
+      },
+      "name": "Auto-AVSR · LRS3 INT8",
+      "backend": "DirectML 0 + CPU",
+      "load_ms": 3900.2234,
+      "processed": 1497,
+      "usable": 1491,
+      "moving_count": 1371,
+      "dropped": 0,
+      "sampled_out": 297,
+      "segments": 10,
+      "cues": 10,
+      "skipped_segments": 0,
+      "dropped_segments": 0,
+      "at": 59826,
+      "elapsed": 39.980411,
+      "cancelled": false,
+      "wall_s": 40.969,
+      "decoder": "ctc",
+      "quality": "balanced",
+      "real_time_factor": 0.683785,
+      "average_fps_worker": 37.443337,
+      "child_peak_mib": 982.152344,
+      "max_queue_observed": 3,
+      "preview_samples": 772,
+      "inference_ms": {
+        "median": 987.382,
+        "p95": 2946.53494
+      },
+      "tracking_ms": {
+        "median": 21.3516,
+        "p95": 31.54063
+      },
+      "end_to_end_ms": {
+        "median": 1173.514,
+        "p95": 3338.95562
+      }
+    },
+    "psa-gpu1": {
+      "backend_requested": "gpu1",
+      "media": {
+        "width": 1280,
+        "height": 720,
+        "duration_ms": 59915,
+        "fps": 29.97003,
+        "codec": "vp9"
+      },
+      "name": "Auto-AVSR · LRS3 INT8",
+      "backend": "DirectML 1 + CPU",
+      "load_ms": 4868.007,
+      "processed": 1497,
+      "usable": 1491,
+      "moving_count": 1371,
+      "dropped": 0,
+      "sampled_out": 297,
+      "segments": 10,
+      "cues": 10,
+      "skipped_segments": 0,
+      "dropped_segments": 0,
+      "at": 59826,
+      "elapsed": 38.370995,
+      "cancelled": false,
+      "wall_s": 39.328,
+      "decoder": "ctc",
+      "quality": "balanced",
+      "real_time_factor": 0.656397,
+      "average_fps_worker": 39.013844,
+      "child_peak_mib": 479.777344,
+      "max_queue_observed": 3,
+      "preview_samples": 754,
+      "inference_ms": {
+        "median": 596.02785,
+        "p95": 2498.413295
+      },
+      "tracking_ms": {
+        "median": 20.3829,
+        "p95": 25.481265
+      },
+      "end_to_end_ms": {
+        "median": 713.71365,
+        "p95": 2725.853745
+      }
+    },
+    "cdc-en-eval": {
+      "backend_requested": "cpu",
+      "media": {
+        "width": 540,
+        "height": 360,
+        "duration_ms": 59957,
+        "fps": 30,
+        "codec": "vp8"
+      },
+      "name": "Auto-AVSR · LRS3 INT8",
+      "backend": "CPU",
+      "load_ms": 2164.6149,
+      "processed": 1498,
+      "usable": 695,
+      "moving_count": 463,
+      "dropped": 0,
+      "sampled_out": 299,
+      "segments": 13,
+      "cues": 8,
+      "skipped_segments": 6,
+      "dropped_segments": 0,
+      "at": 59867,
+      "elapsed": 28.725089,
+      "cancelled": false,
+      "wall_s": 29.469,
+      "decoder": "ctc",
+      "quality": "balanced",
+      "real_time_factor": 0.491502,
+      "average_fps_worker": 52.149534,
+      "child_peak_mib": 499.644531,
+      "max_queue_observed": 3,
+      "preview_samples": 609,
+      "inference_ms": {
+        "median": 273.9132,
+        "p95": 620.83856
+      },
+      "tracking_ms": {
+        "median": 16.9107,
+        "p95": 25.1483
+      },
+      "end_to_end_ms": {
+        "median": 383.7367,
+        "p95": 1408.5019
+      },
+      "reference_words": 156,
+      "word_edits": 141,
+      "wer": 0.903846,
+      "reference_chars": 733,
+      "char_edits": 576,
+      "cer": 0.785812
+    },
+    "address-eval": {
+      "backend_requested": "cpu",
+      "media": {
+        "width": 854,
+        "height": 480,
+        "duration_ms": 249268,
+        "fps": 29.97,
+        "codec": "vp9"
+      },
+      "name": "Auto-AVSR · LRS3 INT8",
+      "backend": "CPU",
+      "load_ms": 2474.0899,
+      "processed": 6230,
+      "usable": 5766,
+      "moving_count": 5028,
+      "dropped": 0,
+      "sampled_out": 1238,
+      "segments": 43,
+      "cues": 41,
+      "skipped_segments": 0,
+      "dropped_segments": 0,
+      "at": 249149,
+      "elapsed": 142.552852,
+      "cancelled": false,
+      "wall_s": 143.454,
+      "decoder": "ctc",
+      "quality": "balanced",
+      "real_time_factor": 0.575501,
+      "average_fps_worker": 43.703089,
+      "child_peak_mib": 605.546875,
+      "max_queue_observed": 3,
+      "rss_mib_by_progress_percent": {
+        "10": 422.7,
+        "20": 367.7,
+        "30": 324.6,
+        "40": 323.4,
+        "50": 309.2,
+        "60": 365.4,
+        "70": 309.9,
+        "80": 341.4,
+        "90": 345.2,
+        "100": 329.4
+      },
+      "preview_samples": 3224,
+      "inference_ms": {
+        "median": 1241.3298,
+        "p95": 1685.17075
+      },
+      "tracking_ms": {
+        "median": 21.0162,
+        "p95": 37.89587
+      },
+      "end_to_end_ms": {
+        "median": 1343.0819,
+        "p95": 1807.36747
+      },
+      "reference_words": 669,
+      "word_edits": 145,
+      "wer": 0.216741,
+      "reference_chars": 3146,
+      "char_edits": 427,
+      "cer": 0.135728
+    },
+    "vlr-eval-ctc": {
+      "benchmark": "VLR-6 · labels from ASR",
+      "decoder": "ctc",
+      "quality": "balanced",
+      "load_s": 5.184,
+      "peak_mib": 1061.2,
+      "total": {
+        "processed": 984,
+        "usable": 782,
+        "cues": 9,
+        "word_edits": 42,
+        "reference_words": 120,
+        "char_edits": 120,
+        "reference_chars": 401,
+        "duration_ms": 39768,
+        "wer": 0.35,
+        "cer": 0.299252
+      },
+      "clips": [
+        {
+          "part": 1,
+          "duration_ms": 5137,
+          "processed": 129,
+          "usable": 129,
+          "segment_frames": [
+            129
+          ],
+          "inference_ms": [
+            3548.2
+          ],
+          "cues": 1,
+          "elapsed_s": 7.257,
+          "reference_words": 20,
+          "word_edits": 5,
+          "wer": 0.25,
+          "reference_chars": 69,
+          "char_edits": 11,
+          "cer": 0.15942
+        },
+        {
+          "part": 2,
+          "duration_ms": 4655,
+          "processed": 116,
+          "usable": 97,
+          "segment_frames": [
+            97
+          ],
+          "inference_ms": [
+            940.9
+          ],
+          "cues": 1,
+          "elapsed_s": 3.054,
+          "reference_words": 20,
+          "word_edits": 6,
+          "wer": 0.3,
+          "reference_chars": 69,
+          "char_edits": 20,
+          "cer": 0.289855
+        },
+        {
+          "part": 3,
+          "duration_ms": 7333,
+          "processed": 183,
+          "usable": 0,
+          "segment_frames": [],
+          "inference_ms": [],
+          "cues": 0,
+          "elapsed_s": 0.669,
+          "reference_words": 20,
+          "word_edits": 20,
+          "wer": 1,
+          "reference_chars": 60,
+          "char_edits": 60,
+          "cer": 1
+        },
+        {
+          "part": 4,
+          "duration_ms": 5000,
+          "processed": 115,
+          "usable": 115,
+          "segment_frames": [
+            125
+          ],
+          "inference_ms": [
+            1109.9
+          ],
+          "cues": 1,
+          "elapsed_s": 3.175,
+          "reference_words": 20,
+          "word_edits": 2,
+          "wer": 0.1,
+          "reference_chars": 69,
+          "char_edits": 5,
+          "cer": 0.072464
+        },
+        {
+          "part": 5,
+          "duration_ms": 8360,
+          "processed": 209,
+          "usable": 209,
+          "segment_frames": [
+            56,
+            153
+          ],
+          "inference_ms": [
+            705.1,
+            1353.9
+          ],
+          "cues": 2,
+          "elapsed_s": 5.915,
+          "reference_words": 20,
+          "word_edits": 6,
+          "wer": 0.3,
+          "reference_chars": 68,
+          "char_edits": 15,
+          "cer": 0.220588
+        },
+        {
+          "part": 6,
+          "duration_ms": 9283,
+          "processed": 232,
+          "usable": 232,
+          "segment_frames": [
+            22,
+            131,
+            40,
+            20
+          ],
+          "inference_ms": [
+            446.9,
+            1402.7,
+            479.7,
+            293.3
+          ],
+          "cues": 4,
+          "elapsed_s": 7.068,
+          "reference_words": 20,
+          "word_edits": 3,
+          "wer": 0.15,
+          "reference_chars": 66,
+          "char_edits": 9,
+          "cer": 0.136364
+        }
+      ]
+    },
+    "vlr-eval-beam": {
+      "benchmark": "VLR-6 · labels from ASR",
+      "decoder": "beam",
+      "quality": "balanced",
+      "load_s": 4.002,
+      "peak_mib": 1197.8,
+      "total": {
+        "processed": 984,
+        "usable": 782,
+        "cues": 9,
+        "word_edits": 41,
+        "reference_words": 120,
+        "char_edits": 114,
+        "reference_chars": 401,
+        "duration_ms": 39768,
+        "wer": 0.341667,
+        "cer": 0.284289
+      },
+      "clips": [
+        {
+          "part": 1,
+          "duration_ms": 5137,
+          "processed": 129,
+          "usable": 129,
+          "segment_frames": [
+            129
+          ],
+          "inference_ms": [
+            6143.8
+          ],
+          "cues": 1,
+          "elapsed_s": 10.178,
+          "reference_words": 20,
+          "word_edits": 6,
+          "wer": 0.3,
+          "reference_chars": 69,
+          "char_edits": 13,
+          "cer": 0.188406
+        },
+        {
+          "part": 2,
+          "duration_ms": 4655,
+          "processed": 116,
+          "usable": 97,
+          "segment_frames": [
+            97
+          ],
+          "inference_ms": [
+            1558.6
+          ],
+          "cues": 1,
+          "elapsed_s": 3.697,
+          "reference_words": 20,
+          "word_edits": 6,
+          "wer": 0.3,
+          "reference_chars": 69,
+          "char_edits": 20,
+          "cer": 0.289855
+        },
+        {
+          "part": 3,
+          "duration_ms": 7333,
+          "processed": 183,
+          "usable": 0,
+          "segment_frames": [],
+          "inference_ms": [],
+          "cues": 0,
+          "elapsed_s": 0.701,
+          "reference_words": 20,
+          "word_edits": 20,
+          "wer": 1,
+          "reference_chars": 60,
+          "char_edits": 60,
+          "cer": 1
+        },
+        {
+          "part": 4,
+          "duration_ms": 5000,
+          "processed": 115,
+          "usable": 115,
+          "segment_frames": [
+            125
+          ],
+          "inference_ms": [
+            1704.5
+          ],
+          "cues": 1,
+          "elapsed_s": 4.126,
+          "reference_words": 20,
+          "word_edits": 1,
+          "wer": 0.05,
+          "reference_chars": 69,
+          "char_edits": 2,
+          "cer": 0.028986
+        },
+        {
+          "part": 5,
+          "duration_ms": 8360,
+          "processed": 209,
+          "usable": 209,
+          "segment_frames": [
+            56,
+            153
+          ],
+          "inference_ms": [
+            800.1,
+            1924.7
+          ],
+          "cues": 2,
+          "elapsed_s": 6.275,
+          "reference_words": 20,
+          "word_edits": 4,
+          "wer": 0.2,
+          "reference_chars": 68,
+          "char_edits": 10,
+          "cer": 0.147059
+        },
+        {
+          "part": 6,
+          "duration_ms": 9283,
+          "processed": 232,
+          "usable": 232,
+          "segment_frames": [
+            22,
+            131,
+            40,
+            20
+          ],
+          "inference_ms": [
+            374.1,
+            1594.8,
+            631.3,
+            361
+          ],
+          "cues": 4,
+          "elapsed_s": 6.607,
+          "reference_words": 20,
+          "word_edits": 4,
+          "wer": 0.2,
+          "reference_chars": 66,
+          "char_edits": 9,
+          "cer": 0.136364
+        }
+      ]
+    },
+    "warm-stream-vi": {
+      "source": "paced video file, no physical camera, no UI",
+      "model": "vietlip-so17",
+      "time_to_input_s": 7.288446,
+      "file_fps": 25.0,
+      "supplied": 209,
+      "supply_s": 8.32009,
+      "supplied_fps": 24.99973,
+      "preview_samples": 208,
+      "observed_preview_fps": 24.880115,
+      "queue_high_water": 2,
+      "peak_mib": 1046.953125,
+      "type": "done",
+      "processed": 209,
+      "usable": 209,
+      "moving_count": 194,
+      "dropped": 0,
+      "sampled_out": 0,
+      "segments": 3,
+      "cues": 3,
+      "skipped_segments": 0,
+      "dropped_segments": 0,
+      "at": 8320.0,
+      "elapsed": 16.318186,
+      "cancelled": false,
+      "tracking_ms": {
+        "median": 18.83555,
+        "p95": 25.57687
+      },
+      "frame_ms": {
+        "median": 19.20095,
+        "p95": 27.66717
+      },
+      "processing_fps": {
+        "median": 25.005519,
+        "p95": 28.394987
+      },
+      "latency_ms": {
+        "median": 1232.8513,
+        "p95": 2968.76941
+      },
+      "end_to_end_ms": {
+        "median": 1248.8236,
+        "p95": 2989.48849
+      }
+    },
+    "warm-stream-en": {
+      "source": "paced video file, no physical camera, no UI",
+      "model": "auto-avsr-en",
+      "time_to_input_s": 3.763806,
+      "file_fps": 29.97003,
+      "supplied": 1794,
+      "supply_s": 59.827002,
+      "supplied_fps": 29.969745,
+      "preview_samples": 1783,
+      "observed_preview_fps": 29.785984,
+      "queue_high_water": 3,
+      "peak_mib": 562.761719,
+      "type": "done",
+      "processed": 1783,
+      "usable": 1776,
+      "moving_count": 1658,
+      "dropped": 11,
+      "sampled_out": 0,
+      "segments": 14,
+      "cues": 13,
+      "skipped_segments": 0,
+      "dropped_segments": 0,
+      "at": 59826.0,
+      "elapsed": 63.974341,
+      "cancelled": false,
+      "tracking_ms": {
+        "median": 20.9173,
+        "p95": 34.67185
+      },
+      "frame_ms": {
+        "median": 21.802,
+        "p95": 87.64803
+      },
+      "processing_fps": {
+        "median": 29.952673,
+        "p95": 30.544971
+      },
+      "latency_ms": {
+        "median": 966.89,
+        "p95": 1369.928175
+      },
+      "end_to_end_ms": {
+        "median": 988.94255,
+        "p95": 1399.65889
+      }
+    },
+    "ui-probe-en": {
+      "model": "auto-avsr-en",
+      "mode": "offscreen 1290x800, no physical camera",
+      "wall_s": 35.542415,
+      "qt_probe_interval_ms": 16,
+      "timer_events": 2042,
+      "renders": 753,
+      "cues": 10,
+      "gaps_above_100ms": 0,
+      "max_parent_rss_mib": 91.8125,
+      "max_combined_rss_mib": 624.207031,
+      "event_gap_ms": {
+        "p50": 16.2645,
+        "p95": 32.2629,
+        "p99": 36.6033,
+        "max": 69.9414
+      },
+      "offscreen_render_ms": {
+        "p50": 13.7876,
+        "p95": 20.3819,
+        "p99": 24.1549,
+        "max": 30.1212
+      }
+    },
+    "ui-probe-vi": {
+      "model": "vietlip-so17",
+      "mode": "offscreen 1290x800, no physical camera",
+      "wall_s": 11.683388,
+      "qt_probe_interval_ms": 16,
+      "timer_events": 723,
+      "renders": 99,
+      "cues": 2,
+      "gaps_above_100ms": 0,
+      "max_parent_rss_mib": 91.328125,
+      "max_combined_rss_mib": 1110.976562,
+      "event_gap_ms": {
+        "p50": 16.1202,
+        "p95": 25.811,
+        "p99": 29.9213,
+        "max": 67.3976
+      },
+      "offscreen_render_ms": {
+        "p50": 12.3268,
+        "p95": 14.3536,
+        "p99": 15.3534,
+        "max": 16.3437
+      }
+    },
+    "repeat-stream-vi": {
+      "source": "paced video file, no physical camera, no UI",
+      "model": "vietlip-so17",
+      "time_to_input_s": 5.209255,
+      "file_fps": 25.0,
+      "supplied": 209,
+      "supply_s": 8.320373,
+      "supplied_fps": 24.99888,
+      "preview_samples": 209,
+      "observed_preview_fps": 24.99888,
+      "queue_high_water": 2,
+      "peak_mib": 1044.574219,
+      "type": "done",
+      "processed": 209,
+      "usable": 209,
+      "moving_count": 194,
+      "dropped": 0,
+      "sampled_out": 0,
+      "segments": 3,
+      "cues": 3,
+      "skipped_segments": 0,
+      "dropped_segments": 0,
+      "at": 8320.0,
+      "elapsed": 14.073465,
+      "cancelled": false,
+      "tracking_ms": {
+        "median": 15.517,
+        "p95": 21.03318
+      },
+      "frame_ms": {
+        "median": 15.8961,
+        "p95": 22.99388
+      },
+      "processing_fps": {
+        "median": 25.002307,
+        "p95": 27.682437
+      },
+      "latency_ms": {
+        "median": 1146.5958,
+        "p95": 2350.28568
+      },
+      "end_to_end_ms": {
+        "median": 1160.8667,
+        "p95": 2365.72514
+      }
+    },
+    "repeat-stream-en": {
+      "source": "paced video file, no physical camera, no UI",
+      "model": "auto-avsr-en",
+      "time_to_input_s": 3.150693,
+      "file_fps": 29.97003,
+      "supplied": 1794,
+      "supply_s": 59.826104,
+      "supplied_fps": 29.970195,
+      "preview_samples": 1794,
+      "observed_preview_fps": 29.970195,
+      "queue_high_water": 3,
+      "peak_mib": 575.804688,
+      "type": "done",
+      "processed": 1794,
+      "usable": 1787,
+      "moving_count": 1670,
+      "dropped": 0,
+      "sampled_out": 0,
+      "segments": 14,
+      "cues": 13,
+      "skipped_segments": 0,
+      "dropped_segments": 0,
+      "at": 59826.0,
+      "elapsed": 63.243369,
+      "cancelled": false,
+      "tracking_ms": {
+        "median": 16.4752,
+        "p95": 24.291945
+      },
+      "frame_ms": {
+        "median": 17.1573,
+        "p95": 25.716335
+      },
+      "processing_fps": {
+        "median": 29.968316,
+        "p95": 30.12638
+      },
+      "latency_ms": {
+        "median": 775.2007,
+        "p95": 871.247575
+      },
+      "end_to_end_ms": {
+        "median": 794.9088,
+        "p95": 889.579135
+      }
+    }
+  }
+}

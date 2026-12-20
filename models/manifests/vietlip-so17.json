@@ -1,0 +1,26 @@
+{
+  "id": "vietlip-so17",
+  "name": "VietLip · SO17",
+  "adapter": "vietlip_so17",
+  "language": "vi",
+  "license": "Thử nghiệm cục bộ · chưa rõ quyền phân phối lại",
+  "source": "https://github.com/ntthienphuc/Vietlip/releases/tag/vietlip-1.10.5-so17",
+  "tokens": 2002,
+  "files": [
+    {
+      "name": "SO_seed17.pt",
+      "size": 973779255,
+      "sha256": "cddfb8c79f1db9d66695c0b1b7e2d98837187c600668a8aee3ccdd5b58981ecc"
+    },
+    {
+      "name": "vi.model",
+      "size": 29678,
+      "sha256": "6b8c7e138d86282217fad89d7e2be9452a90d398a4e034d9d390586c145e499b"
+    },
+    {
+      "name": "vi_units.txt",
+      "size": 21904,
+      "sha256": "90b0875aa114daad969c70d48589db7bfb49da548ea4d0f86bd07dab0514dfda"
+    }
+  ]
+}
